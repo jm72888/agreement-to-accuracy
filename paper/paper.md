@@ -2,6 +2,7 @@
 
 **Jason Marks**
 Independent researcher
+Contact: jm72888@gmail.com
 
 *Preprint, 2026-12-14. Not peer reviewed.*
 
@@ -306,6 +307,8 @@ Judged by score-level agreement, none of the five LLMs matches trained essay rat
 ---
 
 ## Statements
+
+**Ethics.** This study is a secondary analysis of two publicly released corpora and involved no contact with participants. The corpus authors removed identifying information, and essays that raters flagged as containing any were excluded.
 
 **Conflict of interest.** The author has no financial relationship with Anthropic, Alibaba or any testing organization. The models were accessed through paid public APIs and a freely available local download.
 
