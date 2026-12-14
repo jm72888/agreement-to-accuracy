@@ -1,10 +1,12 @@
 # From Agreement to Accuracy: Evaluating Five Large Language Models Against Trained Essay Raters
 
-**Jason Marks**
-Independent researcher
+**Jason Marks**  
+Independent researcher  
 Contact: jm72888@gmail.com
 
 *Preprint, 2026-12-14. Not peer reviewed.*
+
+*Author note.* Jason Marks holds a PhD in industrial and organizational psychology from Louisiana Tech University. ORCID: 0009-0003-4839-1020.
 
 ---
 
