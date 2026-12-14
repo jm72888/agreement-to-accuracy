@@ -68,6 +68,10 @@ The code and reports were written before the paper's terminology was settled:
 - **Data, results and documentation** (score files, sample ID lists, tables, reports, figures, analysis plan): CC BY 4.0, see `LICENSE-DATA.md`. Reuse freely with credit.
 - **Paper** (`paper/`): licence set where the preprint is posted.
 
+## Repository
+
+https://github.com/jm72888/agreement-to-accuracy
+
 ## Citation
 
 Marks, J. (2026). *From agreement to accuracy: Evaluating five large language models against

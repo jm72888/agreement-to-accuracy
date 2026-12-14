@@ -3,7 +3,7 @@
 **Jason Marks**
 Independent researcher
 
-*Preprint draft, 2026-12-14. Not peer reviewed.*
+*Preprint, 2026-12-14. Not peer reviewed.*
 
 ---
 
@@ -311,7 +311,7 @@ Judged by score-level agreement, none of the five LLMs matches trained essay rat
 
 **Use of AI.** Claude (Anthropic) assisted with writing the analysis code, running the analyses and drafting this paper. The author designed the study, set the analysis plan and approved every change to it, and reviewed every analysis and every sentence. Using a Claude model as a research assistant in a study that evaluates Claude models is a potential source of bias; all analyses are available in the published code, and every number in this paper was checked against the results files by script.
 
-**Data and code availability.** ELLIPSE and PERSUADE 2.0 are publicly available from their authors. The analysis plan, code, prompts and results tables will be published with this paper, together with the essay identifiers and each model's scores for every essay scored. Essay texts, including the edited and corrected versions, are not redistributed; the original essays are available from the corpus authors.
+**Data and code availability.** ELLIPSE and PERSUADE 2.0 are publicly available from their authors. The analysis plan, code, prompts and results tables are available at https://github.com/jm72888/agreement-to-accuracy, together with the essay identifiers and each model's scores for every essay scored. Code is released under the MIT licence; data, results and documentation under CC BY 4.0. Essay texts, including the edited and corrected versions, are not redistributed; the original essays are available from the corpus authors.
 
 **Funding.** None. Total API spend was $58.58.
 
