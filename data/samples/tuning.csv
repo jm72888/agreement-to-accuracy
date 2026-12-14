@@ -1,0 +1,301 @@
+text_id_kaggle,split,prompt,Overall,band
+5C2A497012B9,train,Distance learning,3.0,middle
+B7468C4DD17C,train,Distance learning,3.5,middle
+FF8BAC351714,train,Distance learning,2.0,low
+7203112033A1,train,Distance learning,3.5,middle
+FB4EAE59106B,train,Distance learning,3.5,middle
+DCE82F61BE10,train,Distance learning,3.0,middle
+2844FD2BF83B,train,Distance learning,3.0,middle
+D58980F5EC66,train,Distance learning,3.5,middle
+7302457525D4,train,Distance learning,2.0,low
+4D7E52C79A3D,train,Distance learning,3.5,middle
+5574E4DD548A,train,Distance learning,2.0,low
+ECF265A73C7E,train,Distance learning,4.0,middle
+ACE3E472041C,train,Distance learning,2.5,middle
+04ACA7EB3994,train,Distance learning,4.0,middle
+9D8B3825C355,train,Distance learning,2.5,middle
+FF13996AB0B3,train,Distance learning,3.5,middle
+1649A2246587,train,Distance learning,4.0,middle
+ACA08DBF39EE,train,Distance learning,2.0,low
+E6EF69520940,train,Distance learning,3.5,middle
+6805FE96E548,train,Distance learning,4.0,middle
+76C0FD26B20A,train,Distance learning,2.0,low
+EB1500B8EA75,train,Distance learning,2.5,middle
+A9B3B0AEE38B,train,Career commitment,3.0,middle
+D6CCEE56DA9D,train,Career commitment,2.5,middle
+0F7900292BB6,train,Career commitment,3.0,middle
+9702AD260172,train,Career commitment,3.0,middle
+40467A05CC2A,train,Career commitment,3.0,middle
+06E81109FE92,train,Career commitment,2.0,low
+1C0E34879BB0,train,Career commitment,2.5,middle
+B5AA232A7261,train,Career commitment,2.0,low
+40AF66A621E0,train,Career commitment,2.0,low
+5DD1954E47A8,train,Career commitment,3.5,middle
+FB1A86FB4BFC,train,Career commitment,3.0,middle
+AA0CD6D22CA3,train,Career commitment,3.5,middle
+E0BFF1488787,train,Career commitment,2.5,middle
+15968BD9B40A,train,Career commitment,3.5,middle
+0AFC8CE27321,train,Career commitment,4.5,high
+EF5B4AE52BE6,train,Career commitment,3.0,middle
+8F3B39C509B9,train,Career commitment,2.5,middle
+97A27B9801B5,train,Career commitment,2.5,middle
+10AC7944DC4A,train,Success and failure,3.0,middle
+4A38761A2CBB,train,Success and failure,3.5,middle
+D537BE6997F7,train,Success and failure,3.0,middle
+057EE790CCEA,train,Success and failure,2.5,middle
+17230E94E6CF,train,Success and failure,2.0,low
+78A3B43DFF8E,train,Success and failure,2.0,low
+98C692B7B152,train,Success and failure,3.0,middle
+DD00E48BC258,train,Success and failure,3.0,middle
+B1E1608C016D,train,Success and failure,3.0,middle
+4D3C1E2D2E03,train,Success and failure,2.5,middle
+DD91A86810BD,train,Success and failure,3.0,middle
+0C30A2A5D998,train,Success and failure,2.5,middle
+973B1B44F884,train,Success and failure,3.5,middle
+EFF1803E4B81,train,Success and failure,3.0,middle
+BBE74D844874,train,Success and failure,4.0,middle
+21B100A503DC,train,Success and failure,4.0,middle
+46977B27324C,train,Success and failure,4.0,middle
+41D9F5D10332,train,Being busy,3.5,middle
+FA43581AD6D1,train,Being busy,3.5,middle
+12F89E196E97,train,Being busy,3.0,middle
+0A4CDC286F8C,train,Being busy,3.0,middle
+9613CEAFE86E,train,Being busy,3.5,middle
+FCD0FB7FE622,train,Being busy,2.0,low
+F92C1E979556,train,Being busy,2.0,low
+EF6B8CD5EDE9,train,Being busy,2.5,middle
+AD097EE6B6D7,train,Being busy,3.5,middle
+7155F142CE58,train,Being busy,3.5,middle
+4ACFA2D3D0A1,train,Being busy,3.0,middle
+200671752EE0,train,Being busy,4.5,high
+0E22A47D358E,train,Being busy,2.0,low
+E2E6984894BC,train,Being busy,2.5,middle
+20E2B07931F3,train,Being busy,3.0,middle
+8D1CD79C0F8D,train,Being busy,3.0,middle
+9A5193D1C19B,train,Positive attitudes,3.0,middle
+53CF6D801CAF,train,Positive attitudes,5.0,high
+FD98A503573E,train,Positive attitudes,3.0,middle
+B2B6C25D967A,train,Positive attitudes,2.5,middle
+882F6EC806E9,train,Positive attitudes,2.5,middle
+1FAC31F5C8DC,train,Positive attitudes,4.0,middle
+89506A98AC2B,train,Positive attitudes,3.0,middle
+287BE4F26530,train,Positive attitudes,2.5,middle
+E5F1CCC31762,train,Positive attitudes,3.0,middle
+FFA3D98123DC,train,Positive attitudes,3.0,middle
+D2D9D0C94A14,train,Positive attitudes,2.0,low
+7AC357DAA5D7,train,Positive attitudes,4.0,middle
+0CB1237268E3,train,Positive attitudes,3.0,middle
+D36CCF111F86,train,Positive attitudes,3.5,middle
+9CCE6697A5B1,train,Impact of technology,3.0,middle
+5F467A8F3896,train,Impact of technology,3.5,middle
+FA130BF0072E,train,Impact of technology,3.0,middle
+ADC42265FD32,train,Impact of technology,3.0,middle
+907275FA42D0,train,Impact of technology,2.5,middle
+29FCF6DFFFFC,train,Impact of technology,3.0,middle
+9086C0A2BF10,train,Impact of technology,2.5,middle
+3BDF36560245,train,Impact of technology,2.5,middle
+DF058CBE24A6,train,Impact of technology,3.0,middle
+FE7CACFB2B1A,train,Impact of technology,3.0,middle
+D3C9A3C2BB08,train,Impact of technology,3.5,middle
+84765FE3E472,train,Impact of technology,2.5,middle
+168C858F93A3,train,Impact of technology,3.0,middle
+D3D5841674F5,train,Impact of technology,3.5,middle
+6134797D8497,train,First impressions,3.0,middle
+B3145EA3395B,train,First impressions,2.5,middle
+D25F59B6DC95,train,First impressions,3.5,middle
+F792FE4DCF1A,train,First impressions,3.0,middle
+BC1F1C37721E,train,First impressions,3.5,middle
+880188B5EED8,train,First impressions,3.5,middle
+87669696162F,train,First impressions,3.0,middle
+D4490C9F73B9,train,First impressions,3.0,middle
+FE3F2F729D98,train,First impressions,2.5,middle
+4744A861D13F,train,First impressions,4.0,middle
+AC3111702C95,train,First impressions,4.0,middle
+69C15737269C,train,First impressions,2.5,middle
+0C1EDBE2EEC3,train,First impressions,4.0,middle
+63314DE11287,train,Trying something beyond what you have mastered,3.0,middle
+AEDDD593BF0F,train,Trying something beyond what you have mastered,3.0,middle
+A4DA4201903F,train,Trying something beyond what you have mastered,2.0,low
+F7CF6202A7FA,train,Trying something beyond what you have mastered,3.5,middle
+B9F6B348FC3A,train,Trying something beyond what you have mastered,2.0,low
+8A2A9C25B642,train,Trying something beyond what you have mastered,3.0,middle
+84CE7281265F,train,Trying something beyond what you have mastered,2.0,low
+D6B34BAFC908,train,Trying something beyond what you have mastered,2.5,middle
+FC2050EA9039,train,Trying something beyond what you have mastered,3.5,middle
+51DA4BA94C7C,train,Trying something beyond what you have mastered,4.0,middle
+D6504339A690,train,Trying something beyond what you have mastered,3.5,middle
+72732FD01203,train,Trying something beyond what you have mastered,3.0,middle
+0F9FDD188673,train,Trying something beyond what you have mastered,2.5,middle
+5F8F76B7A6FD,train,Three-year high school program,3.0,middle
+4B6DF39107CC,train,Three-year high school program,4.0,middle
+8836B8EFCE5A,train,Three-year high school program,3.0,middle
+CA7EF1C7C3FE,train,Three-year high school program,3.5,middle
+9F68BAB4FB63,train,Three-year high school program,3.0,middle
+791AF7B78178,train,Three-year high school program,3.0,middle
+C1BED9EF3630,train,Three-year high school program,4.0,middle
+380164B1BAB5,train,Three-year high school program,4.0,middle
+E2687856AA7D,train,Three-year high school program,4.0,middle
+7138786DA45C,train,Three-year high school program,3.0,middle
+E7A9FD471BE3,train,Three-year high school program,3.0,middle
+B03AB7243AE5,train,Three-year high school program,3.0,middle
+60ED0B48B8F2,train,Individuality,2.0,low
+FF8BCBD76108,train,Individuality,2.5,middle
+A0D47C0DD67F,train,Individuality,3.0,middle
+C277BE295A41,train,Individuality,3.5,middle
+9B4EEAAB752E,train,Individuality,3.0,middle
+A0E95D8119F7,train,Individuality,2.5,middle
+C70AEFA3CD16,train,Individuality,3.0,middle
+269026CFBEC9,train,Individuality,2.0,low
+623B7BD7613C,train,Individuality,4.0,middle
+6521895BA018,train,Individuality,2.5,middle
+E91431653DE3,train,Individuality,2.5,middle
+4608287E9B30,train,Individuality,3.0,middle
+F27DE7F7F3AB,train,Four-day work week,2.0,low
+A22EECAB91E9,train,Four-day work week,3.0,middle
+BFA732D9C006,train,Four-day work week,4.0,middle
+2A2AE5FB899F,train,Four-day work week,3.0,middle
+EFB208F9EF60,train,Four-day work week,2.5,middle
+F52394B3500C,train,Four-day work week,3.0,middle
+D743AC1EB08D,train,Four-day work week,4.0,middle
+B6D958C73D90,train,Four-day work week,2.5,middle
+F2B390040C12,train,Four-day work week,2.5,middle
+FC2D44D20533,train,Four-day work week,2.5,middle
+F9111CF0A009,train,Four-day work week,3.0,middle
+2A6F8A794455,train,Working with a group or alone,3.0,middle
+B370B0D18727,train,Working with a group or alone,4.0,middle
+EC0B04508F7C,train,Working with a group or alone,3.0,middle
+301A4BFAE56A,train,Working with a group or alone,3.0,middle
+F386245C7C21,train,Working with a group or alone,3.5,middle
+C0800EF2C22A,train,Working with a group or alone,2.0,low
+FBE9FF521DD1,train,Working with a group or alone,3.5,middle
+F5609AECDD96,train,Working with a group or alone,2.5,middle
+869B37DA1D3E,train,Working with a group or alone,3.0,middle
+FA145FA7B678,train,Working with a group or alone,2.0,low
+197F95A99618,train,Self-reliance,4.5,high
+9F27EAC1E27D,train,Self-reliance,3.5,middle
+E76B3F5205CD,train,Self-reliance,1.5,low
+2157AE4AFAA6,train,Self-reliance,3.5,middle
+F3E2F311D829,train,Self-reliance,2.5,middle
+B403A4E28BCE,train,Self-reliance,3.5,middle
+FE700406E7D4,train,Self-reliance,2.5,middle
+F5FAD709AAFC,train,Self-reliance,2.5,middle
+71A9098715EB,train,Self-reliance,4.0,middle
+F90A6181BBCA,train,Self-reliance,4.5,high
+9D716D9F4EBA,train,Lunch menus,2.5,middle
+E47A7E497F78,train,Lunch menus,3.0,middle
+5061F044BC43,train,Lunch menus,3.0,middle
+FFAEAF8D0C90,train,Lunch menus,2.0,low
+7D0CE6E00B68,train,Lunch menus,2.0,low
+AD19BF721C0F,train,Lunch menus,3.0,middle
+8283155E54A0,train,Lunch menus,2.5,middle
+8A7299DA28E5,train,Influences of character,3.5,middle
+ED4CAEB0D7A3,train,Influences of character,2.0,low
+E69E62149A87,train,Influences of character,2.5,middle
+F73899060D94,train,Influences of character,3.0,middle
+F2649F7F089F,train,Influences of character,2.5,middle
+D684AE8A9418,train,Influences of character,4.0,middle
+FA0619D6A0DF,train,Influences of character,4.0,middle
+F893E9ED1F0C,train,Extended school day,3.0,middle
+4CB787139508,train,Extended school day,3.0,middle
+3438C0C5ACEA,train,Extended school day,5.0,high
+C537E278BAE6,train,Extended school day,3.0,middle
+D80B98C274D4,train,Extended school day,3.5,middle
+A643E3470F54,train,Extended school day,3.0,middle
+9AC838864995,train,Extended school day,3.5,middle
+3DCF3E6F4A13,train,Year-round school,3.0,middle
+6269A525D482,train,Year-round school,3.5,middle
+34553E598A00,train,Year-round school,2.5,middle
+EB0F373C1D2A,train,Year-round school,4.5,high
+38B60A8516C2,train,Year-round school,3.5,middle
+FDC94E0FE9C8,train,Influencing behavior,3.5,middle
+EE99F74CAE44,train,Influencing behavior,3.0,middle
+7982F5F494E2,train,Influencing behavior,3.0,middle
+4906FE42D823,train,Influencing behavior,3.0,middle
+ED6070D470FF,train,Influencing behavior,4.0,middle
+FCD5885AE01E,train,Cell phones in classrooms,2.0,low
+FA55AEEF8F9C,train,Cell phones in classrooms,4.0,middle
+89ADE1CC1BEC,train,Cell phones in classrooms,4.0,middle
+5DEDECE96044,train,Cell phones in classrooms,3.5,middle
+F5D2D8C81370,train,Cell phones in classrooms,4.0,middle
+FCC2991C1760,train,Enjoyable educational activities,3.0,middle
+FA5BCD4CBF5A,train,Enjoyable educational activities,3.0,middle
+E52BD4FC3FF0,train,Enjoyable educational activities,2.0,low
+6867A6767D25,train,Enjoyable educational activities,3.5,middle
+F73B27B9A443,train,Enjoyable educational activities,4.0,middle
+FA2DE7E82907,train,Praising student work,2.5,middle
+F7CBE1D11BF8,train,Praising student work,3.5,middle
+E07F7A913FB6,train,Praising student work,4.5,high
+5056C7637313,train,Praising student work,2.5,middle
+EC8590A774E6,train,Praising student work,2.5,middle
+FE722240CBB7,train,Internships and shadowing,3.0,middle
+F8A3497B5F2D,train,Internships and shadowing,4.0,middle
+D679B3291B9C,train,Internships and shadowing,3.5,middle
+2B3CB2A6D7D0,train,Internships and shadowing,3.0,middle
+FF66DA76E15F,train,Imagination,3.0,middle
+FA4D2DB3B9EA,train,Imagination,3.0,middle
+DEC2A1A6A1CA,train,Imagination,4.0,middle
+310CDA45739E,train,Imagination,3.5,middle
+F65D9047F656,train,Spending time outdoors,2.5,middle
+AB0686BA42E5,train,Spending time outdoors,3.0,middle
+AE178808D4FB,train,Spending time outdoors,3.5,middle
+6130E5495CB1,train,Spending time outdoors,2.0,low
+FA078892658B,train,Curfews for teenagers,3.5,middle
+CDA4015E635A,train,Curfews for teenagers,2.5,middle
+D06EDF336392,train,Curfews for teenagers,2.5,middle
+58F6D70A2DC7,train,Curfews for teenagers,3.5,middle
+FC211F7815F2,train,Afterschool homework club,3.5,middle
+B3241FAB44C9,train,Afterschool homework club,3.5,middle
+BA9DA5122C58,train,Afterschool homework club,4.0,middle
+39BB85E5CB5A,train,Afterschool homework club,2.5,middle
+FFA6690BC309,train,Controlling extracurricular involvement,4.0,middle
+BA89E5BB44E3,train,Controlling extracurricular involvement,2.5,middle
+E8EE54F7A2AD,train,Controlling extracurricular involvement,2.5,middle
+307D618AF467,train,Controlling extracurricular involvement,3.5,middle
+28661F47D728,train,Creative arts requirement,2.5,middle
+2716F5E20A4F,train,Creative arts requirement,1.5,low
+9DCB91B1F18D,train,Creative arts requirement,3.0,middle
+23FC0A3DF4C9,train,Creative arts requirement,3.0,middle
+515244292F97,train,Seeking multiple opinions,3.0,middle
+15FD5B635B50,train,Seeking multiple opinions,3.5,middle
+408A7D3D2EEC,train,Seeking multiple opinions,3.0,middle
+FED42BB10805,train,Seeking multiple opinions,2.5,middle
+DCB9EAF9C92A,train,Cell phones at school,3.0,middle
+0FF307182628,train,Cell phones at school,2.5,middle
+33E25E6A8028,train,Cell phones at school,3.0,middle
+C1F640A29D37,train,Letter to employer,3.5,middle
+227569D39F6D,train,Letter to employer,3.0,middle
+6013DA298542,train,Letter to employer,2.5,middle
+C1EAD0C50570,train,Mandatory extracurricular activities,2.0,low
+13C400DD9794,train,Mandatory extracurricular activities,2.0,low
+410E1DE75773,train,Mandatory extracurricular activities,3.0,middle
+C3E8D00403D9,train,Community service,3.5,middle
+13E1CB9819CB,train,Community service,4.0,middle
+2C7750B811F3,train,Community service,3.0,middle
+F7CC31D47F06,train,Talents and skills,3.5,middle
+1AD12415C4DB,train,Talents and skills,2.5,middle
+5C656CD57F67,train,Talents and skills,3.5,middle
+F5EA98F42452,train,Places to visit,4.0,middle
+198F2ABF2971,train,Places to visit,4.0,middle
+5A74C94F9813,train,Places to visit,2.5,middle
+998DA357F910,train,Lessons with elementary school students,3.0,middle
+3A9630FC8DFA,train,Lessons with elementary school students,2.5,middle
+1A039B3091BA,train,Lessons with elementary school students,2.5,middle
+B8624C2D465A,train,Grades for extracurricular activities,2.5,middle
+69FF884BCEA1,train,Grades for extracurricular activities,2.0,low
+323F5DADC975,train,Grades for extracurricular activities,2.5,middle
+A6AECACCFAA8,train,Benefits of a problem,3.0,middle
+A25E8EBA43CA,train,Benefits of a problem,2.5,middle
+DF23B896A1C2,train,Benefits of a problem,3.0,middle
+C0B30026B439,train,Future accomplishments,3.0,middle
+BA3B6D562BB1,train,Future accomplishments,2.5,middle
+F160E7B1FD96,train,Future accomplishments,3.5,middle
+2B621C2F0716,train,Learning from the experience of others,2.0,low
+E069D2A8AE1E,train,Learning from the experience of others,4.0,middle
+279245CFCCF4,train,Honesty,3.5,middle
+E8AB23A796F1,train,Honesty,2.0,low
+2175BC2F7C2C,train,Benefits of a good attitude,3.5,middle
+D4A38C52F57D,train,Benefits of a good attitude,3.5,middle
+2BFB0A8F50E1,train,Setting our aim,3.0,middle
+8F78E9AF1D0E,train,Setting our aim,3.5,middle
+21EFAE02832D,train,Summer projects,2.5,middle
+71F1B96A18BB,train,Summer projects,3.0,middle

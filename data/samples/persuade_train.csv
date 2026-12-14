@@ -1,0 +1,528 @@
+text_id_kaggle,human_score,prompt_name,gender,grade_level,ell_status,race_ethnicity,economically_disadvantaged,student_disability_status,essay_word_count,stratum,weight
+7CF8EEE92A86,2,Cell phones at school,F,8,No,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,180,other,18.68285714285714
+98949D219E5F,4,Mandatory extracurricular activities,M,8,No,Two or more races/Other,Not economically disadvantaged,Not identified as having disability,572,other,18.68285714285714
+1F4234C9B91C,3,Mandatory extracurricular activities,M,8,No,White,Not economically disadvantaged,Identified as having disability,216,other,18.68285714285714
+F6CA5589DCDA,3,Distance learning,F,12,Yes,Black/African American,Economically disadvantaged,Not identified as having disability,648,ell,1.0
+0F0813F0146A,4,Summer projects,M,10,Yes,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,582,ell,1.0
+6C6F9213C5C4,4,Seeking multiple opinions,F,8,No,White,Not economically disadvantaged,Not identified as having disability,372,other,18.68285714285714
+E63821C43C7A,4,Community service,F,8,No,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,233,other,18.68285714285714
+25DE215F8B82,3,Distance learning,F,12,Yes,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,500,ell,1.0
+11BEB30F68EA,2,Seeking multiple opinions,F,8,Yes,Hispanic/Latino,Not economically disadvantaged,Not identified as having disability,191,ell,1.0
+E96117D22492,6,Distance learning,F,11,No,White,Not economically disadvantaged,Not identified as having disability,666,other,18.68285714285714
+11F106935EDA,5,Distance learning,M,11,Yes,Asian/Pacific Islander,Not economically disadvantaged,Not identified as having disability,605,ell,1.0
+194F79C3C5C0,3,Cell phones at school,F,8,Yes,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,288,ell,1.0
+7785695E4128,2,Community service,M,8,No,White,Not economically disadvantaged,Not identified as having disability,170,other,18.68285714285714
+1EEFEAF4481C,3,Seeking multiple opinions,M,8,No,White,Not economically disadvantaged,Not identified as having disability,235,other,18.68285714285714
+A3C528075F41,2,Community service,M,8,No,White,Not economically disadvantaged,Not identified as having disability,167,other,18.68285714285714
+2ACB43DD4A24,5,Seeking multiple opinions,M,8,No,White,Not economically disadvantaged,Not identified as having disability,650,other,18.68285714285714
+6ABC44A06B02,4,Distance learning,M,12,Yes,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,1480,ell,1.0
+B3A830730FB7,2,Community service,M,8,No,Black/African American,Economically disadvantaged,Not identified as having disability,316,other,18.68285714285714
+AA63BFA27A2C,4,Distance learning,F,12,Yes,Hispanic/Latino,Not economically disadvantaged,Not identified as having disability,491,ell,1.0
+25B15676D65B,3,Seeking multiple opinions,M,8,No,Black/African American,Economically disadvantaged,Not identified as having disability,365,other,18.68285714285714
+7903205CD088,3,Cell phones at school,M,8,No,White,Not economically disadvantaged,Not identified as having disability,218,other,18.68285714285714
+1C9E388C17B8,4,Seeking multiple opinions,F,8,Yes,Asian/Pacific Islander,Not economically disadvantaged,Not identified as having disability,387,ell,1.0
+97CF6EF5FE26,3,Seeking multiple opinions,F,8,No,White,Not economically disadvantaged,Not identified as having disability,261,other,18.68285714285714
+639AB094CEB1,1,Grades for extracurricular activities,M,8,Yes,Hispanic/Latino,Economically disadvantaged,Identified as having disability,274,ell,1.0
+1202C1C507A0,6,Summer projects,F,11,No,Black/African American,Not economically disadvantaged,Not identified as having disability,670,other,18.68285714285714
+D43178C538DF,2,Seeking multiple opinions,M,8,No,Hispanic/Latino,Economically disadvantaged,Identified as having disability,1073,other,18.68285714285714
+1F0FE892EC33,4,Mandatory extracurricular activities,F,8,No,White,Not economically disadvantaged,Not identified as having disability,429,other,18.68285714285714
+C8BDD6A253D2,5,Seeking multiple opinions,M,8,No,White,Not economically disadvantaged,Not identified as having disability,820,other,18.68285714285714
+7DD12D888212,3,Distance learning,M,12,Yes,Asian/Pacific Islander,Economically disadvantaged,Identified as having disability,351,ell,1.0
+9003CAD2E74F,4,Summer projects,F,11,No,White,Not economically disadvantaged,Not identified as having disability,418,other,18.68285714285714
+99D4D5568B75,4,Community service,M,8,No,White,Not economically disadvantaged,Not identified as having disability,429,other,18.68285714285714
+8D1BE4C96059,2,Summer projects,M,11,Yes,White,Economically disadvantaged,Not identified as having disability,292,ell,1.0
+EE0947EB2C78,3,Distance learning,M,12,Yes,Hispanic/Latino,Not economically disadvantaged,Not identified as having disability,255,ell,1.0
+9168DF355F2F,3,Distance learning,F,12,Yes,Hispanic/Latino,Not economically disadvantaged,Not identified as having disability,225,ell,1.0
+450F44822D14,1,Seeking multiple opinions,F,8,Yes,Black/African American,Economically disadvantaged,Identified as having disability,332,ell,1.0
+2B53D5D29EAE,3,Grades for extracurricular activities,M,8,No,White,Not economically disadvantaged,Not identified as having disability,244,other,18.68285714285714
+6A93EFD01EB1,5,Distance learning,M,11,No,White,Not economically disadvantaged,Not identified as having disability,414,other,18.68285714285714
+0959BDBD0FB4,4,Seeking multiple opinions,M,8,No,White,Not economically disadvantaged,Identified as having disability,469,other,18.68285714285714
+3030A5BB7889,3,Cell phones at school,M,8,No,White,Not economically disadvantaged,Not identified as having disability,260,other,18.68285714285714
+D6B7EE7B040D,5,Distance learning,M,11,No,White,Not economically disadvantaged,Identified as having disability,818,other,18.68285714285714
+139FC472EA3E,4,Grades for extracurricular activities,M,8,No,White,Not economically disadvantaged,Identified as having disability,532,other,18.68285714285714
+AD2EB78655F2,4,Distance learning,F,11,Yes,Hispanic/Latino,Not economically disadvantaged,Not identified as having disability,382,ell,1.0
+B5083253724F,5,Grades for extracurricular activities,F,8,No,White,Not economically disadvantaged,Not identified as having disability,549,other,18.68285714285714
+F5DD72FA313E,3,Distance learning,F,12,Yes,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,570,ell,1.0
+A61B36D58594,5,Summer projects,F,11,No,Black/African American,Economically disadvantaged,Not identified as having disability,753,other,18.68285714285714
+22FD17FB1BEB,5,Summer projects,F,11,No,Hispanic/Latino,Not economically disadvantaged,Not identified as having disability,696,other,18.68285714285714
+A588F05DC41F,4,Summer projects,M,11,No,White,Not economically disadvantaged,Identified as having disability,358,other,18.68285714285714
+8E83FB707B87,3,Community service,F,8,Yes,Black/African American,Economically disadvantaged,Not identified as having disability,409,ell,1.0
+ECE0D33B9B85,4,Distance learning,F,11,Yes,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,501,ell,1.0
+BD4B01D328B0,3,Grades for extracurricular activities,M,8,No,White,Economically disadvantaged,Identified as having disability,206,other,18.68285714285714
+7863164BA896,5,Distance learning,M,11,No,White,Economically disadvantaged,Not identified as having disability,645,other,18.68285714285714
+54CACD132533,3,Seeking multiple opinions,M,8,No,White,Not economically disadvantaged,Identified as having disability,540,other,18.68285714285714
+22164E215B04,3,Distance learning,M,12,Yes,White,Economically disadvantaged,Not identified as having disability,313,ell,1.0
+A070588C06AF,4,Cell phones at school,M,8,No,Two or more races/Other,Not economically disadvantaged,Not identified as having disability,340,other,18.68285714285714
+C5D21B0E0FD6,4,Distance learning,F,12,Yes,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,1584,ell,1.0
+66B4C5358537,5,Seeking multiple opinions,M,8,No,Asian/Pacific Islander,Not economically disadvantaged,Not identified as having disability,830,other,18.68285714285714
+E46C52182D66,6,Distance learning,F,11,No,Asian/Pacific Islander,Economically disadvantaged,Not identified as having disability,757,other,18.68285714285714
+D62BC508C6BB,5,Seeking multiple opinions,F,8,No,White,Not economically disadvantaged,Not identified as having disability,626,other,18.68285714285714
+D637A78C881E,3,Distance learning,M,12,Yes,Hispanic/Latino,Economically disadvantaged,Identified as having disability,255,ell,1.0
+268675CF9C2B,2,Mandatory extracurricular activities,M,8,No,Hispanic/Latino,Not economically disadvantaged,Not identified as having disability,301,other,18.68285714285714
+5CE0E9A7214D,2,Community service,F,8,Yes,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,217,ell,1.0
+572D5C1F21BC,5,Distance learning,M,11,No,White,Not economically disadvantaged,Not identified as having disability,650,other,18.68285714285714
+C879A485810D,1,Community service,F,8,Yes,Hispanic/Latino,Economically disadvantaged,Identified as having disability,161,ell,1.0
+8B3DB5B8F0B7,3,Seeking multiple opinions,M,8,No,Hispanic/Latino,Economically disadvantaged,Identified as having disability,262,other,18.68285714285714
+A2386ED7E56F,3,Seeking multiple opinions,M,8,No,Black/African American,Not economically disadvantaged,Identified as having disability,495,other,18.68285714285714
+C2ABDAC2BC2C,4,Distance learning,M,11,No,Black/African American,Economically disadvantaged,Not identified as having disability,921,other,18.68285714285714
+497BE4933DED,5,Summer projects,M,11,No,White,Not economically disadvantaged,Not identified as having disability,882,other,18.68285714285714
+134BAA2D43CF,2,Distance learning,M,11,Yes,Hispanic/Latino,Not economically disadvantaged,Identified as having disability,303,ell,1.0
+F359E262A14A,2,Distance learning,M,11,Yes,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,659,ell,1.0
+CE38BA1D5ECB,2,Distance learning,M,11,Yes,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,171,ell,1.0
+B7ACED7ED339,3,Distance learning,M,11,Yes,White,Economically disadvantaged,Identified as having disability,344,ell,1.0
+424944E8A883,4,Mandatory extracurricular activities,M,8,No,Hispanic/Latino,Economically disadvantaged,Identified as having disability,414,other,18.68285714285714
+BCF1394768B1,4,Mandatory extracurricular activities,F,8,No,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,497,other,18.68285714285714
+BF040431FB95,3,Distance learning,M,12,Yes,Black/African American,Not economically disadvantaged,Not identified as having disability,387,ell,1.0
+BDB04C58DD28,3,Grades for extracurricular activities,F,8,No,Asian/Pacific Islander,Not economically disadvantaged,Not identified as having disability,229,other,18.68285714285714
+A74C8E09C566,5,Distance learning,F,11,No,White,Not economically disadvantaged,Not identified as having disability,420,other,18.68285714285714
+408959B1EA22,2,Summer projects,F,11,Yes,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,694,ell,1.0
+6AA91C1058ED,3,Cell phones at school,M,8,No,White,Not economically disadvantaged,Not identified as having disability,280,other,18.68285714285714
+8D73796D52E9,6,Summer projects,F,11,No,Asian/Pacific Islander,Economically disadvantaged,Not identified as having disability,983,other,18.68285714285714
+60C183CFA58F,5,Distance learning,F,11,No,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,999,other,18.68285714285714
+3F142A739C54,4,Summer projects,F,10,No,Black/African American,Not economically disadvantaged,Not identified as having disability,424,other,18.68285714285714
+DAC85E32DCED,3,Seeking multiple opinions,M,8,No,Black/African American,Economically disadvantaged,Not identified as having disability,517,other,18.68285714285714
+24122D3D3AED,3,Grades for extracurricular activities,M,8,No,White,Not economically disadvantaged,Not identified as having disability,260,other,18.68285714285714
+522A99CEF90C,5,Grades for extracurricular activities,F,8,No,Black/African American,Not economically disadvantaged,Not identified as having disability,400,other,18.68285714285714
+C6C50AA537AF,2,Cell phones at school,M,8,Yes,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,308,ell,1.0
+2CE045D2EBA4,4,Distance learning,M,12,Yes,Asian/Pacific Islander,Economically disadvantaged,Not identified as having disability,621,ell,1.0
+264C52745EE1,3,Community service,F,8,No,Asian/Pacific Islander,Not economically disadvantaged,Not identified as having disability,303,other,18.68285714285714
+DC7A5FB980EB,5,Mandatory extracurricular activities,F,8,Yes,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,1068,ell,1.0
+C3AE86A7A222,4,Mandatory extracurricular activities,M,8,Yes,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,333,ell,1.0
+2E7E6EBD372D,5,Seeking multiple opinions,F,8,No,White,Not economically disadvantaged,Not identified as having disability,935,other,18.68285714285714
+5ED9F80F1134,4,Distance learning,M,12,Yes,Hispanic/Latino,Not economically disadvantaged,Not identified as having disability,863,ell,1.0
+13BC8BC3654E,3,Distance learning,M,12,Yes,Asian/Pacific Islander,Economically disadvantaged,Not identified as having disability,244,ell,1.0
+F605023B87A7,5,Summer projects,F,11,No,Black/African American,Economically disadvantaged,Not identified as having disability,624,other,18.68285714285714
+2634F01562BB,2,Cell phones at school,F,8,No,White,Economically disadvantaged,Not identified as having disability,183,other,18.68285714285714
+9BD577FF5D3C,4,Grades for extracurricular activities,M,8,No,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,439,other,18.68285714285714
+723AE830442A,3,Mandatory extracurricular activities,M,8,Yes,Hispanic/Latino,Economically disadvantaged,Identified as having disability,264,ell,1.0
+391FDAA58AA0,3,Distance learning,M,12,Yes,Hispanic/Latino,Not economically disadvantaged,Not identified as having disability,241,ell,1.0
+2E0830F07EC8,4,Cell phones at school,F,8,No,White,Economically disadvantaged,Not identified as having disability,427,other,18.68285714285714
+952CB87D4897,5,Seeking multiple opinions,M,8,No,Two or more races/Other,Not economically disadvantaged,Not identified as having disability,743,other,18.68285714285714
+C0BFC88C5F4E,5,Seeking multiple opinions,M,8,No,Black/African American,Not economically disadvantaged,Not identified as having disability,702,other,18.68285714285714
+AC0FEEED417B,3,Distance learning,M,12,Yes,Hispanic/Latino,Not economically disadvantaged,Identified as having disability,427,ell,1.0
+6292FA7E5BD1,3,Distance learning,F,12,Yes,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,347,ell,1.0
+A01A09B4DF9A,3,Distance learning,F,12,Yes,Black/African American,Economically disadvantaged,Not identified as having disability,372,ell,1.0
+72B22E89D0EE,4,Community service,M,8,No,Black/African American,Not economically disadvantaged,Not identified as having disability,377,other,18.68285714285714
+6E2EA3B14180,3,Grades for extracurricular activities,F,8,No,White,Economically disadvantaged,Not identified as having disability,272,other,18.68285714285714
+A524BC074C36,5,Distance learning,F,11,No,Asian/Pacific Islander,Not economically disadvantaged,Not identified as having disability,632,other,18.68285714285714
+B659CCF9A5C5,3,Distance learning,M,11,Yes,Hispanic/Latino,Economically disadvantaged,Identified as having disability,303,ell,1.0
+03990A4F67B4,2,Grades for extracurricular activities,M,8,No,Hispanic/Latino,Not economically disadvantaged,Not identified as having disability,196,other,18.68285714285714
+65994ACB31EF,3,Distance learning,M,12,Yes,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,327,ell,1.0
+90DB680F14F5,3,Distance learning,F,10,Yes,Asian/Pacific Islander,Not economically disadvantaged,Not identified as having disability,320,ell,1.0
+D762D09E389E,4,Seeking multiple opinions,F,8,No,Asian/Pacific Islander,Not economically disadvantaged,Not identified as having disability,486,other,18.68285714285714
+2379C4EA00DF,5,Distance learning,F,10,No,White,Economically disadvantaged,Not identified as having disability,596,other,18.68285714285714
+615CFA3ABB2B,2,Community service,M,8,No,Hispanic/Latino,,Not identified as having disability,239,other,18.68285714285714
+96E0F82A7BCF,3,Cell phones at school,F,8,No,White,Economically disadvantaged,Not identified as having disability,206,other,18.68285714285714
+2.84131E+11,5,Distance learning,F,11,No,Asian/Pacific Islander,Economically disadvantaged,Not identified as having disability,974,other,18.68285714285714
+C056C8CB9E33,4,Distance learning,F,11,Yes,Hispanic/Latino,Economically disadvantaged,Identified as having disability,282,ell,1.0
+6B54832BDB7F,5,Seeking multiple opinions,F,8,No,White,Economically disadvantaged,Not identified as having disability,677,other,18.68285714285714
+0DE917C7C818,4,Summer projects,M,11,No,Two or more races/Other,Not economically disadvantaged,Not identified as having disability,534,other,18.68285714285714
+4DE2EAF8914F,4,Summer projects,M,11,No,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,660,other,18.68285714285714
+351EB4DBB252,2,Distance learning,M,12,Yes,Black/African American,Economically disadvantaged,Not identified as having disability,180,ell,1.0
+FD8A9514C8BC,5,Seeking multiple opinions,F,8,No,Hispanic/Latino,Not economically disadvantaged,Not identified as having disability,553,other,18.68285714285714
+8563982CE8C7,2,Cell phones at school,M,8,No,White,Not economically disadvantaged,Not identified as having disability,236,other,18.68285714285714
+CFE29EF27A96,5,Cell phones at school,F,8,No,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,586,other,18.68285714285714
+57729F5DAC81,2,Cell phones at school,F,8,No,White,Economically disadvantaged,Not identified as having disability,179,other,18.68285714285714
+0B2C0C1833BF,2,Community service,M,8,No,Black/African American,Economically disadvantaged,Identified as having disability,183,other,18.68285714285714
+DB62D47E5B0D,2,Cell phones at school,F,8,Yes,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,227,ell,1.0
+6D7CB0579AEE,4,Distance learning,F,11,Yes,Hispanic/Latino,Economically disadvantaged,Identified as having disability,537,ell,1.0
+8104E64577EB,4,Mandatory extracurricular activities,F,8,No,Two or more races/Other,Not economically disadvantaged,Identified as having disability,455,other,18.68285714285714
+30935D02377A,3,Community service,M,8,No,White,Not economically disadvantaged,Not identified as having disability,289,other,18.68285714285714
+9281F68924D1,4,Grades for extracurricular activities,F,8,No,White,Not economically disadvantaged,Not identified as having disability,273,other,18.68285714285714
+8AEFE911A7ED,1,Community service,M,8,Yes,Asian/Pacific Islander,Economically disadvantaged,Not identified as having disability,254,ell,1.0
+82EA4B643F77,4,Mandatory extracurricular activities,F,8,No,White,Not economically disadvantaged,Not identified as having disability,508,other,18.68285714285714
+5F8C39B2B552,4,Distance learning,F,10,No,Two or more races/Other,Economically disadvantaged,Not identified as having disability,431,other,18.68285714285714
+A3E66DCF8B6E,4,Seeking multiple opinions,M,8,No,Asian/Pacific Islander,Not economically disadvantaged,Not identified as having disability,380,other,18.68285714285714
+6DF4B6E56381,3,Distance learning,F,12,Yes,Black/African American,Economically disadvantaged,Not identified as having disability,381,ell,1.0
+356088A3EC46,3,Cell phones at school,M,8,No,Hispanic/Latino,Not economically disadvantaged,Not identified as having disability,258,other,18.68285714285714
+B496C551E6D8,4,Mandatory extracurricular activities,M,8,No,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,322,other,18.68285714285714
+DE706AB4435F,3,Seeking multiple opinions,F,8,Yes,American Indian/Alaskan Native,Economically disadvantaged,Not identified as having disability,372,ell,1.0
+E661EBA39ADC,5,Distance learning,M,11,No,Black/African American,Economically disadvantaged,Not identified as having disability,871,other,18.68285714285714
+24C5ED476177,5,Summer projects,F,11,No,White,Not economically disadvantaged,Not identified as having disability,612,other,18.68285714285714
+41D5D90F8287,6,Distance learning,F,11,No,Black/African American,Economically disadvantaged,Not identified as having disability,704,other,18.68285714285714
+3F7A0163C8E7,2,Community service,F,8,No,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,188,other,18.68285714285714
+9E6D1C0F5762,2,Community service,F,8,No,White,Not economically disadvantaged,Not identified as having disability,245,other,18.68285714285714
+4B11B66984CF,2,Cell phones at school,F,8,No,Hispanic/Latino,Economically disadvantaged,Identified as having disability,210,other,18.68285714285714
+D5303AAD7E37,4,Distance learning,M,12,Yes,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,399,ell,1.0
+45A5FD941F4A,3,Grades for extracurricular activities,F,8,No,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,255,other,18.68285714285714
+19BE726697A9,4,Distance learning,M,12,Yes,Asian/Pacific Islander,Not economically disadvantaged,Not identified as having disability,352,ell,1.0
+453F56D5BB3E,3,Distance learning,M,12,Yes,Hispanic/Latino,Economically disadvantaged,Identified as having disability,361,ell,1.0
+44066F9A0874,3,Mandatory extracurricular activities,M,8,No,White,Not economically disadvantaged,Not identified as having disability,296,other,18.68285714285714
+C7FA88E9DF3B,6,Summer projects,F,11,No,Asian/Pacific Islander,Not economically disadvantaged,Not identified as having disability,977,other,18.68285714285714
+17E0D40B3CB8,2,Mandatory extracurricular activities,M,8,Yes,Hispanic/Latino,Not economically disadvantaged,Identified as having disability,168,ell,1.0
+0A5299390319,4,Distance learning,F,11,No,Asian/Pacific Islander,Economically disadvantaged,Not identified as having disability,744,other,18.68285714285714
+CEB62725E8AC,3,Cell phones at school,M,8,Yes,Hispanic/Latino,,Not identified as having disability,274,ell,1.0
+56B858DDB45C,3,Distance learning,M,12,Yes,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,230,ell,1.0
+6115AB81F5D6,3,Mandatory extracurricular activities,F,8,Yes,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,214,ell,1.0
+DA2D92B73B67,5,Distance learning,M,11,Yes,Hispanic/Latino,Not economically disadvantaged,Not identified as having disability,516,ell,1.0
+1.67E+46,3,Community service,F,8,No,White,Not economically disadvantaged,Not identified as having disability,288,other,18.68285714285714
+A82F551BD455,2,Summer projects,M,11,Yes,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,305,ell,1.0
+8BA0BFC49C4F,4,Cell phones at school,F,8,No,Black/African American,Economically disadvantaged,Not identified as having disability,374,other,18.68285714285714
+9CC56462B5A0,4,Distance learning,F,12,Yes,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,480,ell,1.0
+A62EBECE741D,2,Mandatory extracurricular activities,M,8,Yes,Hispanic/Latino,Economically disadvantaged,Identified as having disability,242,ell,1.0
+5CC94F3773B1,5,Mandatory extracurricular activities,F,8,No,Hispanic/Latino,Not economically disadvantaged,Not identified as having disability,1076,other,18.68285714285714
+6F29B2264805,3,Seeking multiple opinions,M,8,No,White,Not economically disadvantaged,Not identified as having disability,376,other,18.68285714285714
+FA1B10147C1C,3,Mandatory extracurricular activities,M,8,Yes,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,169,ell,1.0
+9D40E94D6935,3,Distance learning,M,10,No,White,Economically disadvantaged,Not identified as having disability,307,other,18.68285714285714
+AF517D7FA328,3,Seeking multiple opinions,F,8,No,White,Not economically disadvantaged,Identified as having disability,444,other,18.68285714285714
+708226E85CD6,4,Seeking multiple opinions,F,8,No,White,Not economically disadvantaged,Not identified as having disability,610,other,18.68285714285714
+F8173F146C1B,5,Summer projects,F,11,No,White,Not economically disadvantaged,Not identified as having disability,491,other,18.68285714285714
+BF205C369289,4,Distance learning,M,10,No,Black/African American,Not economically disadvantaged,Not identified as having disability,462,other,18.68285714285714
+B0D2190F7312,2,Seeking multiple opinions,M,8,No,White,Not economically disadvantaged,Identified as having disability,263,other,18.68285714285714
+8093D01B2742,4,Seeking multiple opinions,F,8,No,White,Not economically disadvantaged,Not identified as having disability,504,other,18.68285714285714
+65D771A9D1FD,6,Distance learning,M,11,No,White,Not economically disadvantaged,Not identified as having disability,731,other,18.68285714285714
+3899C281559F,3,Distance learning,M,11,Yes,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,478,ell,1.0
+D8C3DD3A74F1,3,Distance learning,F,12,Yes,Black/African American,Economically disadvantaged,Not identified as having disability,527,ell,1.0
+5EB99924C996,4,Seeking multiple opinions,M,8,No,White,Not economically disadvantaged,Not identified as having disability,604,other,18.68285714285714
+A24F3C793D72,4,Seeking multiple opinions,F,8,No,Black/African American,Economically disadvantaged,Not identified as having disability,450,other,18.68285714285714
+2693AFBE8AEF,2,Grades for extracurricular activities,F,8,No,White,Economically disadvantaged,Not identified as having disability,342,other,18.68285714285714
+B3C8CE820C5D,2,Seeking multiple opinions,M,8,Yes,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,232,ell,1.0
+868D445794AB,3,Cell phones at school,M,8,No,Asian/Pacific Islander,Not economically disadvantaged,Not identified as having disability,512,other,18.68285714285714
+0F1830D67AF9,5,Distance learning,M,11,No,White,Economically disadvantaged,Not identified as having disability,629,other,18.68285714285714
+824DAEDF9E75,4,Summer projects,F,11,No,White,Not economically disadvantaged,Not identified as having disability,423,other,18.68285714285714
+417F362A7B19,2,Cell phones at school,M,8,No,Hispanic/Latino,Not economically disadvantaged,Not identified as having disability,153,other,18.68285714285714
+553A7E9B393C,3,Mandatory extracurricular activities,M,8,No,White,Economically disadvantaged,Not identified as having disability,330,other,18.68285714285714
+67BBF262FE34,4,Summer projects,F,10,No,Black/African American,Not economically disadvantaged,Not identified as having disability,501,other,18.68285714285714
+793517BB1BB3,3,Distance learning,F,12,Yes,Asian/Pacific Islander,Economically disadvantaged,Not identified as having disability,562,ell,1.0
+E04915C5EF0F,4,Summer projects,M,11,No,Asian/Pacific Islander,Not economically disadvantaged,Not identified as having disability,287,other,18.68285714285714
+7DF54B9223DC,2,Distance learning,M,12,Yes,Hispanic/Latino,Not economically disadvantaged,Not identified as having disability,184,ell,1.0
+6D39215A55E1,3,Distance learning,M,11,Yes,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,360,ell,1.0
+A385D6FF97BA,3,Mandatory extracurricular activities,M,8,No,Asian/Pacific Islander,Economically disadvantaged,Not identified as having disability,358,other,18.68285714285714
+CFE8C526400C,4,Mandatory extracurricular activities,F,8,No,White,Economically disadvantaged,Not identified as having disability,409,other,18.68285714285714
+C904BF74BED7,2,Seeking multiple opinions,F,8,Yes,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,284,ell,1.0
+9AE88E64DF4C,5,Distance learning,F,12,Yes,Asian/Pacific Islander,Economically disadvantaged,Not identified as having disability,665,ell,1.0
+883880ACBA01,4,Seeking multiple opinions,M,8,No,Asian/Pacific Islander,Not economically disadvantaged,Identified as having disability,745,other,18.68285714285714
+511D6D3C51FB,3,Mandatory extracurricular activities,M,8,No,Two or more races/Other,Not economically disadvantaged,Not identified as having disability,570,other,18.68285714285714
+D20C40B1CBF3,5,Summer projects,M,11,No,White,Economically disadvantaged,Not identified as having disability,580,other,18.68285714285714
+FE0F75B1CFFD,3,Distance learning,F,12,Yes,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,1016,ell,1.0
+25279CF8444F,5,Summer projects,F,11,No,Hispanic/Latino,Not economically disadvantaged,Not identified as having disability,821,other,18.68285714285714
+E6BF8D197E0D,4,Distance learning,F,11,No,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,834,other,18.68285714285714
+93FB5B058E50,4,Seeking multiple opinions,M,8,Yes,Hispanic/Latino,Not economically disadvantaged,Not identified as having disability,518,ell,1.0
+849BE041D1C8,2,Grades for extracurricular activities,F,8,Yes,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,187,ell,1.0
+25FC80C2D25E,4,Distance learning,F,12,Yes,Asian/Pacific Islander,Economically disadvantaged,Not identified as having disability,453,ell,1.0
+B286E6029ECB,3,Seeking multiple opinions,M,8,No,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,492,other,18.68285714285714
+B16C6D2C17BE,3,Mandatory extracurricular activities,M,8,No,Asian/Pacific Islander,Economically disadvantaged,Not identified as having disability,403,other,18.68285714285714
+2E41CEAA9830,2,Community service,F,8,No,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,151,other,18.68285714285714
+D08FD4520B2F,4,Seeking multiple opinions,F,8,No,White,Not economically disadvantaged,Not identified as having disability,488,other,18.68285714285714
+C1D049335CC0,4,Summer projects,F,11,No,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,639,other,18.68285714285714
+5086805A319F,2,Seeking multiple opinions,M,8,Yes,Hispanic/Latino,Not economically disadvantaged,Identified as having disability,320,ell,1.0
+44AD6D44FD83,3,Distance learning,F,10,No,Black/African American,Not economically disadvantaged,Not identified as having disability,855,other,18.68285714285714
+7A532625FFDC,3,Seeking multiple opinions,F,8,No,Black/African American,Not economically disadvantaged,Not identified as having disability,447,other,18.68285714285714
+DBCC1F8F92B5,6,Seeking multiple opinions,F,8,No,Asian/Pacific Islander,Not economically disadvantaged,Not identified as having disability,997,other,18.68285714285714
+709EF21B80F2,5,Seeking multiple opinions,M,8,No,Asian/Pacific Islander,Not economically disadvantaged,Not identified as having disability,593,other,18.68285714285714
+35279D8353D6,2,Grades for extracurricular activities,F,8,No,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,256,other,18.68285714285714
+C6278E01D797,3,Seeking multiple opinions,M,8,No,Two or more races/Other,Not economically disadvantaged,Not identified as having disability,264,other,18.68285714285714
+6E6BCEE073C6,3,Seeking multiple opinions,F,8,No,White,Not economically disadvantaged,Not identified as having disability,301,other,18.68285714285714
+71F8BAE50541,3,Seeking multiple opinions,F,8,No,Black/African American,Not economically disadvantaged,Not identified as having disability,274,other,18.68285714285714
+F53C55BBD326,4,Seeking multiple opinions,F,8,No,Two or more races/Other,Not economically disadvantaged,Not identified as having disability,441,other,18.68285714285714
+923948B18A6D,4,Seeking multiple opinions,F,8,No,White,Not economically disadvantaged,Not identified as having disability,553,other,18.68285714285714
+BCF95C5F4A60,4,Grades for extracurricular activities,F,8,No,White,Not economically disadvantaged,Not identified as having disability,452,other,18.68285714285714
+6AB3E21421F5,5,Summer projects,M,11,No,Asian/Pacific Islander,Not economically disadvantaged,Not identified as having disability,784,other,18.68285714285714
+D1F17C0DED14,4,Seeking multiple opinions,M,8,No,White,Economically disadvantaged,Not identified as having disability,443,other,18.68285714285714
+E3A0D17253B9,2,Distance learning,M,12,Yes,Hispanic/Latino,Economically disadvantaged,Identified as having disability,170,ell,1.0
+C8C6FF614971,5,Summer projects,M,11,No,White,Economically disadvantaged,Not identified as having disability,488,other,18.68285714285714
+CF0214901725,3,Distance learning,F,12,Yes,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,329,ell,1.0
+7F523261B071,4,Grades for extracurricular activities,M,8,No,Asian/Pacific Islander,Not economically disadvantaged,Not identified as having disability,394,other,18.68285714285714
+E3DD9FD8CB78,3,Mandatory extracurricular activities,M,8,Yes,White,Economically disadvantaged,Not identified as having disability,324,ell,1.0
+47F7E409D879,5,Seeking multiple opinions,M,8,Yes,Hispanic/Latino,Not economically disadvantaged,Not identified as having disability,811,ell,1.0
+A9F45F81526E,3,Distance learning,M,12,Yes,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,1073,ell,1.0
+A89206A14C39,4,Distance learning,F,11,No,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,497,other,18.68285714285714
+2319365E6640,3,Seeking multiple opinions,M,8,No,Asian/Pacific Islander,Not economically disadvantaged,Not identified as having disability,458,other,18.68285714285714
+AA6E2A489205,3,Distance learning,F,12,Yes,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,525,ell,1.0
+A451B2D00666,5,Summer projects,F,11,No,White,Economically disadvantaged,Not identified as having disability,743,other,18.68285714285714
+AEF85C085047,5,Distance learning,F,10,No,White,Not economically disadvantaged,Not identified as having disability,560,other,18.68285714285714
+794A0704B01C,4,Summer projects,F,11,No,Black/African American,Not economically disadvantaged,Not identified as having disability,659,other,18.68285714285714
+4790D181C8D5,6,Distance learning,F,11,No,Black/African American,Economically disadvantaged,Not identified as having disability,857,other,18.68285714285714
+43AAC771611C,4,Seeking multiple opinions,M,8,No,White,Not economically disadvantaged,Not identified as having disability,495,other,18.68285714285714
+9F203E3DB9F8,5,Distance learning,F,11,No,Black/African American,Economically disadvantaged,Not identified as having disability,543,other,18.68285714285714
+2DEBD2B0AB2C,2,Seeking multiple opinions,F,8,Yes,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,198,ell,1.0
+2897B71A5E94,2,Distance learning,M,12,Yes,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,246,ell,1.0
+9426B08DA6B0,3,Cell phones at school,M,8,No,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,220,other,18.68285714285714
+C4DFB24CF0DB,3,Seeking multiple opinions,F,8,Yes,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,324,ell,1.0
+C48F269A6ED8,3,Distance learning,M,12,Yes,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,481,ell,1.0
+5AC479FF1B7D,4,Distance learning,F,12,Yes,White,Economically disadvantaged,Not identified as having disability,391,ell,1.0
+3E0A9E722795,4,Distance learning,M,12,Yes,Asian/Pacific Islander,Economically disadvantaged,Not identified as having disability,361,ell,1.0
+0FC32E083BDE,4,Seeking multiple opinions,F,8,No,White,Not economically disadvantaged,Not identified as having disability,473,other,18.68285714285714
+46A196DFB54F,4,Distance learning,F,11,Yes,Hispanic/Latino,Not economically disadvantaged,Not identified as having disability,486,ell,1.0
+AC729925620C,4,Seeking multiple opinions,M,8,No,Two or more races/Other,Economically disadvantaged,Not identified as having disability,459,other,18.68285714285714
+36CC2A1A8BBC,5,Seeking multiple opinions,F,8,No,White,Not economically disadvantaged,Identified as having disability,728,other,18.68285714285714
+A42993C8FE60,3,Mandatory extracurricular activities,F,8,No,Black/African American,Economically disadvantaged,Not identified as having disability,308,other,18.68285714285714
+C55EA5FFDB2D,5,Distance learning,M,11,No,White,Not economically disadvantaged,Not identified as having disability,605,other,18.68285714285714
+4FB1EC92A6CC,4,Summer projects,F,11,No,Black/African American,Not economically disadvantaged,Not identified as having disability,514,other,18.68285714285714
+DDF611F84032,3,Grades for extracurricular activities,F,8,Yes,White,Not economically disadvantaged,Not identified as having disability,347,ell,1.0
+4622343DB96F,3,Seeking multiple opinions,M,8,No,Black/African American,Economically disadvantaged,Not identified as having disability,238,other,18.68285714285714
+07CF059A90F6,6,Distance learning,F,11,No,Hispanic/Latino,Not economically disadvantaged,Not identified as having disability,1056,other,18.68285714285714
+4B201D2C2152,3,Seeking multiple opinions,M,8,No,Black/African American,Not economically disadvantaged,Not identified as having disability,321,other,18.68285714285714
+857D1D3BC2C6,4,Distance learning,M,12,Yes,Black/African American,Not economically disadvantaged,Not identified as having disability,553,ell,1.0
+28A7B5B9219E,4,Grades for extracurricular activities,M,8,Yes,White,Economically disadvantaged,Not identified as having disability,400,ell,1.0
+86E5ADAE8206,4,Summer projects,M,11,No,White,Not economically disadvantaged,Not identified as having disability,475,other,18.68285714285714
+80CAF7FFFD56,4,Distance learning,F,12,Yes,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,684,ell,1.0
+6614342DF86D,3,Community service,F,8,No,White,Economically disadvantaged,Not identified as having disability,291,other,18.68285714285714
+7E8ED7CA1E70,4,Summer projects,F,11,Yes,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,465,ell,1.0
+2FFBE61E4B84,4,Distance learning,M,11,Yes,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,495,ell,1.0
+F9920D24D31B,3,Distance learning,M,12,Yes,Hispanic/Latino,Not economically disadvantaged,Not identified as having disability,706,ell,1.0
+0C1BFE5E9F69,3,Grades for extracurricular activities,M,8,No,Black/African American,Economically disadvantaged,Not identified as having disability,421,other,18.68285714285714
+CE0E51D39469,5,Summer projects,M,10,No,White,Not economically disadvantaged,Not identified as having disability,717,other,18.68285714285714
+9B9931DF9439,5,Distance learning,M,11,No,Black/African American,Economically disadvantaged,Not identified as having disability,410,other,18.68285714285714
+000E6DE9E817,3,Grades for extracurricular activities,F,8,Yes,Hispanic/Latino,Economically disadvantaged,Identified as having disability,269,ell,1.0
+4C40CE78F807,3,Distance learning,F,11,Yes,Hispanic/Latino,Economically disadvantaged,Identified as having disability,490,ell,1.0
+5E8B50F6DF84,5,Distance learning,F,11,No,White,Not economically disadvantaged,Not identified as having disability,814,other,18.68285714285714
+F59DDBF5DB0B,3,Seeking multiple opinions,F,8,No,Black/African American,Not economically disadvantaged,Not identified as having disability,342,other,18.68285714285714
+F983FFA8BB50,4,Summer projects,F,11,No,White,Not economically disadvantaged,Not identified as having disability,390,other,18.68285714285714
+7F616F0C4D8F,2,Grades for extracurricular activities,M,8,Yes,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,166,ell,1.0
+D8708AEA9667,2,Summer projects,M,11,No,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,260,other,18.68285714285714
+53E064890ABC,6,Mandatory extracurricular activities,M,8,No,Asian/Pacific Islander,Not economically disadvantaged,Not identified as having disability,948,other,18.68285714285714
+E018497ED277,3,Distance learning,F,12,Yes,Asian/Pacific Islander,Not economically disadvantaged,Not identified as having disability,820,ell,1.0
+0DD93F825FD7,6,Distance learning,M,11,No,Black/African American,Not economically disadvantaged,Not identified as having disability,1085,other,18.68285714285714
+60539232A0C9,3,Seeking multiple opinions,F,8,Yes,Hispanic/Latino,Not economically disadvantaged,Not identified as having disability,370,ell,1.0
+D5D8E7DFCF5B,3,Grades for extracurricular activities,F,8,No,White,Not economically disadvantaged,Not identified as having disability,375,other,18.68285714285714
+BE464F52C63D,2,Mandatory extracurricular activities,M,8,Yes,Hispanic/Latino,Economically disadvantaged,Identified as having disability,434,ell,1.0
+E429FF2A24BC,4,Seeking multiple opinions,F,8,No,White,Not economically disadvantaged,Not identified as having disability,416,other,18.68285714285714
+ABE45B3CCAD9,2,Grades for extracurricular activities,M,8,No,White,Economically disadvantaged,Not identified as having disability,217,other,18.68285714285714
+867A58ACE30E,2,Grades for extracurricular activities,F,8,Yes,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,254,ell,1.0
+0949D328CAC8,2,Grades for extracurricular activities,F,8,Yes,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,214,ell,1.0
+3BB2C60B97E4,3,Seeking multiple opinions,F,8,No,Black/African American,Economically disadvantaged,Not identified as having disability,331,other,18.68285714285714
+5B8A26E5511F,4,Seeking multiple opinions,M,8,No,White,Not economically disadvantaged,Not identified as having disability,313,other,18.68285714285714
+ADDAA9A7EB90,4,Distance learning,F,12,Yes,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,362,ell,1.0
+9D1C26B1696F,4,Mandatory extracurricular activities,M,8,No,Black/African American,Not economically disadvantaged,Not identified as having disability,702,other,18.68285714285714
+1F8354F0A861,3,Community service,M,8,No,White,Not economically disadvantaged,Not identified as having disability,210,other,18.68285714285714
+94381B3CEBFA,2,Community service,F,8,No,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,184,other,18.68285714285714
+8387BDBA7F9B,3,Distance learning,F,12,Yes,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,528,ell,1.0
+13493E22AB5A,4,Grades for extracurricular activities,M,8,No,White,Not economically disadvantaged,Not identified as having disability,344,other,18.68285714285714
+F463CF95C8EF,4,Seeking multiple opinions,F,8,No,White,Not economically disadvantaged,Not identified as having disability,499,other,18.68285714285714
+6E3023F09394,2,Grades for extracurricular activities,M,8,No,White,Not economically disadvantaged,Not identified as having disability,223,other,18.68285714285714
+CAC42EC32F44,4,Distance learning,M,11,No,Asian/Pacific Islander,Economically disadvantaged,Not identified as having disability,476,other,18.68285714285714
+87E637213D66,4,Seeking multiple opinions,F,8,No,Black/African American,Economically disadvantaged,Not identified as having disability,526,other,18.68285714285714
+19E9A735673D,3,Seeking multiple opinions,M,8,No,Asian/Pacific Islander,Not economically disadvantaged,Not identified as having disability,340,other,18.68285714285714
+E6D105874F5D,4,Community service,M,8,No,White,Economically disadvantaged,Not identified as having disability,490,other,18.68285714285714
+DB5226FDBAD9,3,Community service,F,8,No,Hispanic/Latino,Not economically disadvantaged,Not identified as having disability,200,other,18.68285714285714
+28CA29BE678E,5,Mandatory extracurricular activities,M,8,No,White,Not economically disadvantaged,Identified as having disability,529,other,18.68285714285714
+C9966CF28678,4,Mandatory extracurricular activities,M,8,No,Asian/Pacific Islander,Not economically disadvantaged,Not identified as having disability,425,other,18.68285714285714
+36456C81A55A,6,Mandatory extracurricular activities,F,8,No,White,Not economically disadvantaged,Not identified as having disability,876,other,18.68285714285714
+626AE66A4F00,4,Seeking multiple opinions,F,8,No,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,412,other,18.68285714285714
+549C74C7A6F8,3,Seeking multiple opinions,M,8,No,White,Not economically disadvantaged,Not identified as having disability,310,other,18.68285714285714
+13299580C8AD,3,Cell phones at school,F,8,No,White,Not economically disadvantaged,Not identified as having disability,322,other,18.68285714285714
+47599B8DE9F9,5,Distance learning,F,11,No,White,Economically disadvantaged,Not identified as having disability,723,other,18.68285714285714
+228615F1933B,5,Summer projects,F,11,No,White,Not economically disadvantaged,Not identified as having disability,522,other,18.68285714285714
+5C5D301481AB,4,Mandatory extracurricular activities,F,8,No,White,Not economically disadvantaged,Not identified as having disability,383,other,18.68285714285714
+B6FA14E88F99,4,Community service,M,8,No,White,Not economically disadvantaged,Not identified as having disability,261,other,18.68285714285714
+6081F7294031,4,Distance learning,M,12,Yes,Black/African American,Economically disadvantaged,Not identified as having disability,420,ell,1.0
+4A81C9528150,4,Seeking multiple opinions,F,8,No,White,Not economically disadvantaged,Not identified as having disability,359,other,18.68285714285714
+F05B7A59CDD2,2,Seeking multiple opinions,M,8,No,Hispanic/Latino,Not economically disadvantaged,Not identified as having disability,202,other,18.68285714285714
+5E178A82D743,1,Community service,F,8,Yes,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,153,ell,1.0
+332C13592AE6,3,Cell phones at school,M,8,No,White,Not economically disadvantaged,Not identified as having disability,313,other,18.68285714285714
+FE01BAE235A1,4,Distance learning,M,11,Yes,Hispanic/Latino,Not economically disadvantaged,Not identified as having disability,474,ell,1.0
+F0DBA31AF30C,3,Cell phones at school,M,8,No,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,570,other,18.68285714285714
+39A822883189,4,Summer projects,F,11,No,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,346,other,18.68285714285714
+F5428139729A,3,Mandatory extracurricular activities,M,8,No,Two or more races/Other,Economically disadvantaged,Not identified as having disability,350,other,18.68285714285714
+ABBF7FEB056D,3,Community service,F,8,No,Black/African American,Not economically disadvantaged,Not identified as having disability,283,other,18.68285714285714
+8A1DE798ADA5,3,Mandatory extracurricular activities,F,8,No,White,Economically disadvantaged,Identified as having disability,318,other,18.68285714285714
+858C24FE7A08,3,Community service,F,8,No,White,Not economically disadvantaged,Not identified as having disability,293,other,18.68285714285714
+F09ACEC4850C,4,Seeking multiple opinions,M,8,No,White,Not economically disadvantaged,Not identified as having disability,513,other,18.68285714285714
+72D8B5600A8F,2,Grades for extracurricular activities,F,8,No,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,288,other,18.68285714285714
+2E5A5418F173,4,Distance learning,F,11,Yes,Hispanic/Latino,Not economically disadvantaged,Identified as having disability,451,ell,1.0
+D5E0305B4E90,3,Seeking multiple opinions,M,8,No,White,Not economically disadvantaged,Not identified as having disability,219,other,18.68285714285714
+6D7A4D514692,5,Seeking multiple opinions,M,8,No,Hispanic/Latino,Not economically disadvantaged,Not identified as having disability,692,other,18.68285714285714
+A187E6D70752,3,Mandatory extracurricular activities,F,8,Yes,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,447,ell,1.0
+8882BE4360A5,4,Distance learning,M,11,No,Black/African American,Economically disadvantaged,Not identified as having disability,522,other,18.68285714285714
+B6F03D0CEABE,5,Summer projects,F,11,No,White,Economically disadvantaged,Not identified as having disability,624,other,18.68285714285714
+8EDD5A7B2310,3,Grades for extracurricular activities,M,8,No,White,Not economically disadvantaged,Not identified as having disability,703,other,18.68285714285714
+ECD640058D57,3,Summer projects,F,11,Yes,Hispanic/Latino,Not economically disadvantaged,Not identified as having disability,1036,ell,1.0
+1CB3534B82E9,4,Distance learning,M,11,No,White,Not economically disadvantaged,Not identified as having disability,474,other,18.68285714285714
+B5C606F0A883,4,Distance learning,F,12,Yes,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,678,ell,1.0
+01B44DA627B6,2,Grades for extracurricular activities,M,8,Yes,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,225,ell,1.0
+BFBD47C22FB3,2,Grades for extracurricular activities,F,8,No,White,Not economically disadvantaged,Not identified as having disability,220,other,18.68285714285714
+7D0190DF4E7D,3,Mandatory extracurricular activities,M,8,No,White,Not economically disadvantaged,Not identified as having disability,293,other,18.68285714285714
+B5A5CFDCE29E,4,Summer projects,F,11,No,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,569,other,18.68285714285714
+B211B7A637A9,2,Grades for extracurricular activities,F,8,No,Asian/Pacific Islander,Not economically disadvantaged,Not identified as having disability,181,other,18.68285714285714
+4C471936CD75,6,Seeking multiple opinions,F,8,No,White,Not economically disadvantaged,Not identified as having disability,1107,other,18.68285714285714
+0AC92FABBDEF,3,Seeking multiple opinions,F,8,No,Black/African American,Economically disadvantaged,Not identified as having disability,320,other,18.68285714285714
+B402430B0616,6,Distance learning,F,10,Yes,White,Economically disadvantaged,Not identified as having disability,754,ell,1.0
+5D44D3B6B7C3,6,Distance learning,F,11,No,Asian/Pacific Islander,Not economically disadvantaged,Not identified as having disability,870,other,18.68285714285714
+46A177920976,3,Grades for extracurricular activities,F,8,No,White,Economically disadvantaged,Not identified as having disability,222,other,18.68285714285714
+916CDD686404,3,Grades for extracurricular activities,F,8,No,Black/African American,Not economically disadvantaged,Not identified as having disability,283,other,18.68285714285714
+45D156498F73,3,Seeking multiple opinions,M,8,No,Black/African American,Not economically disadvantaged,Not identified as having disability,318,other,18.68285714285714
+7EDF56FCB4AC,1,Mandatory extracurricular activities,M,8,Yes,Hispanic/Latino,Economically disadvantaged,Identified as having disability,268,ell,1.0
+A6B380D5DEBB,3,Cell phones at school,M,8,Yes,Hispanic/Latino,,Not identified as having disability,404,ell,1.0
+1A0E4BA7410D,2,Community service,F,8,Yes,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,281,ell,1.0
+EFB9DEFA20F9,4,Seeking multiple opinions,F,8,No,White,Economically disadvantaged,Not identified as having disability,612,other,18.68285714285714
+5C58DF1B1468,3,Grades for extracurricular activities,F,8,No,White,Economically disadvantaged,Not identified as having disability,199,other,18.68285714285714
+10D7845FC5D4,3,Community service,M,8,No,Black/African American,Economically disadvantaged,Not identified as having disability,187,other,18.68285714285714
+D6AA174A32AF,6,Distance learning,M,11,No,White,Not economically disadvantaged,Not identified as having disability,601,other,18.68285714285714
+84705C9E9180,2,Distance learning,M,12,Yes,Hispanic/Latino,Economically disadvantaged,Identified as having disability,202,ell,1.0
+2D765BC7C9E4,3,Mandatory extracurricular activities,M,8,No,White,Economically disadvantaged,Identified as having disability,273,other,18.68285714285714
+D8FA1F4C6D5C,2,Mandatory extracurricular activities,F,8,No,White,Economically disadvantaged,Identified as having disability,168,other,18.68285714285714
+68BC89FB3051,3,Distance learning,M,12,Yes,Hispanic/Latino,Not economically disadvantaged,Not identified as having disability,613,ell,1.0
+6B9F6BDE002B,6,Distance learning,F,11,No,White,Not economically disadvantaged,Not identified as having disability,806,other,18.68285714285714
+D1B06A3C02B3,5,Summer projects,M,11,No,Black/African American,Not economically disadvantaged,Not identified as having disability,653,other,18.68285714285714
+1F939ECCB2B7,2,Mandatory extracurricular activities,M,8,Yes,Hispanic/Latino,Economically disadvantaged,Identified as having disability,251,ell,1.0
+5F0A95402125,5,Distance learning,F,10,No,Black/African American,Economically disadvantaged,Not identified as having disability,624,other,18.68285714285714
+DEE347FC135C,4,Seeking multiple opinions,F,8,Yes,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,439,ell,1.0
+A79CF9AC2B58,4,Summer projects,M,11,No,Black/African American,Not economically disadvantaged,Not identified as having disability,320,other,18.68285714285714
+3B3B9B273B93,3,Seeking multiple opinions,M,8,No,White,Not economically disadvantaged,Not identified as having disability,650,other,18.68285714285714
+79125DE3F351,4,Cell phones at school,F,8,No,White,Not economically disadvantaged,Not identified as having disability,289,other,18.68285714285714
+BF9A3A65135E,3,Seeking multiple opinions,M,8,No,White,Not economically disadvantaged,Not identified as having disability,289,other,18.68285714285714
+C6F509A96B5B,3,Cell phones at school,M,8,No,White,Economically disadvantaged,Not identified as having disability,250,other,18.68285714285714
+0257D9E42247,3,Grades for extracurricular activities,M,8,No,White,Economically disadvantaged,Not identified as having disability,369,other,18.68285714285714
+4FF7C90E8071,3,Seeking multiple opinions,M,8,No,Black/African American,Not economically disadvantaged,Not identified as having disability,442,other,18.68285714285714
+AA9CF617C348,4,Summer projects,M,11,No,Black/African American,Not economically disadvantaged,Not identified as having disability,414,other,18.68285714285714
+6415C4D644EE,2,Grades for extracurricular activities,M,8,Yes,Hispanic/Latino,Not economically disadvantaged,Not identified as having disability,161,ell,1.0
+A0935CEA2649,4,Mandatory extracurricular activities,M,8,No,Asian/Pacific Islander,Not economically disadvantaged,Not identified as having disability,511,other,18.68285714285714
+AEEEFCE714A1,6,Summer projects,F,11,No,Asian/Pacific Islander,Not economically disadvantaged,Not identified as having disability,743,other,18.68285714285714
+A5DA0D5410DE,3,Mandatory extracurricular activities,M,8,No,White,Not economically disadvantaged,Not identified as having disability,294,other,18.68285714285714
+10E7A0414D14,3,Distance learning,F,11,Yes,Hispanic/Latino,Not economically disadvantaged,Not identified as having disability,512,ell,1.0
+68F5B0E051A5,4,Cell phones at school,M,8,No,Black/African American,Not economically disadvantaged,Not identified as having disability,440,other,18.68285714285714
+19BE60654AFE,4,Distance learning,F,12,Yes,White,Not economically disadvantaged,Not identified as having disability,431,ell,1.0
+D0CE35FADE7A,2,Seeking multiple opinions,F,8,No,White,Not economically disadvantaged,Not identified as having disability,179,other,18.68285714285714
+A3636EF8A9CA,2,Mandatory extracurricular activities,F,8,Yes,Hispanic/Latino,Not economically disadvantaged,Not identified as having disability,354,ell,1.0
+2089EF1099EB,3,Distance learning,F,12,Yes,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,1135,ell,1.0
+3C9ABAD0EB27,4,Distance learning,M,10,No,Black/African American,Economically disadvantaged,Not identified as having disability,890,other,18.68285714285714
+DBB8D193FF22,3,Mandatory extracurricular activities,M,8,No,White,Economically disadvantaged,Not identified as having disability,364,other,18.68285714285714
+D287C855A18A,4,Mandatory extracurricular activities,F,8,Yes,Asian/Pacific Islander,Not economically disadvantaged,Not identified as having disability,476,ell,1.0
+D1C69AFBCE83,3,Community service,F,8,Yes,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,292,ell,1.0
+4F829961E964,3,Mandatory extracurricular activities,F,8,No,White,Not economically disadvantaged,Not identified as having disability,429,other,18.68285714285714
+37B0303FA993,4,Distance learning,F,11,Yes,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,433,ell,1.0
+CEB3F5203744,4,Summer projects,M,11,Yes,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,570,ell,1.0
+E4DC7BF5147E,3,Community service,F,8,No,White,Economically disadvantaged,Not identified as having disability,404,other,18.68285714285714
+A60ED461EEC9,3,Mandatory extracurricular activities,M,8,Yes,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,361,ell,1.0
+2B557F0EF764,6,Distance learning,M,11,No,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,1020,other,18.68285714285714
+59A14F276C3E,6,Summer projects,F,11,No,White,Not economically disadvantaged,Not identified as having disability,879,other,18.68285714285714
+26788B95F2F2,2,Grades for extracurricular activities,M,8,Yes,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,173,ell,1.0
+E5C8A407F6EE,6,Summer projects,M,11,No,White,Not economically disadvantaged,Not identified as having disability,757,other,18.68285714285714
+D83490F6B0B5,4,Distance learning,M,11,No,Asian/Pacific Islander,Not economically disadvantaged,Not identified as having disability,422,other,18.68285714285714
+31BC49520E9D,4,Community service,F,8,No,White,Not economically disadvantaged,Not identified as having disability,346,other,18.68285714285714
+8FBA79DE20E6,3,Grades for extracurricular activities,M,8,No,White,Not economically disadvantaged,Not identified as having disability,246,other,18.68285714285714
+0B4FAC7A4A8B,2,Grades for extracurricular activities,F,8,Yes,Black/African American,Economically disadvantaged,Not identified as having disability,276,ell,1.0
+8A63149E402C,6,Distance learning,M,11,No,White,Not economically disadvantaged,Not identified as having disability,1084,other,18.68285714285714
+EE6FAC759013,4,Seeking multiple opinions,F,8,No,White,Not economically disadvantaged,Not identified as having disability,554,other,18.68285714285714
+32D0A06A0A23,2,Grades for extracurricular activities,M,8,Yes,Hispanic/Latino,Economically disadvantaged,Identified as having disability,196,ell,1.0
+B81988A56B6A,4,Seeking multiple opinions,M,8,No,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,346,other,18.68285714285714
+979E6E963094,2,Mandatory extracurricular activities,M,8,No,Hispanic/Latino,Not economically disadvantaged,Not identified as having disability,363,other,18.68285714285714
+91B840A41637,4,Summer projects,F,10,No,Black/African American,Not economically disadvantaged,Not identified as having disability,577,other,18.68285714285714
+0CF61A389E37,4,Distance learning,M,11,No,Black/African American,Economically disadvantaged,Identified as having disability,291,other,18.68285714285714
+D7DD6B53B8B6,4,Mandatory extracurricular activities,F,8,No,Hispanic/Latino,Not economically disadvantaged,Not identified as having disability,576,other,18.68285714285714
+E3DB63C503FC,3,Seeking multiple opinions,F,8,No,Asian/Pacific Islander,Economically disadvantaged,Not identified as having disability,260,other,18.68285714285714
+96D8BFEF6A8B,3,Community service,M,8,No,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,213,other,18.68285714285714
+E659800B906C,2,Community service,M,8,No,White,Economically disadvantaged,Identified as having disability,163,other,18.68285714285714
+04D4F9F350F6,3,Distance learning,M,12,Yes,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,323,ell,1.0
+41A3FC274B69,4,Seeking multiple opinions,F,8,No,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,996,other,18.68285714285714
+85150B337E02,3,Cell phones at school,F,8,Yes,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,215,ell,1.0
+6402C64B1444,4,Grades for extracurricular activities,F,8,No,White,Economically disadvantaged,Not identified as having disability,537,other,18.68285714285714
+E9A10ABAF3B6,3,Mandatory extracurricular activities,M,8,No,Two or more races/Other,Economically disadvantaged,Not identified as having disability,239,other,18.68285714285714
+B7C1ABD185A4,2,Grades for extracurricular activities,F,8,Yes,Hispanic/Latino,Economically disadvantaged,Identified as having disability,194,ell,1.0
+6B030715E953,5,Mandatory extracurricular activities,F,8,Yes,Hispanic/Latino,Not economically disadvantaged,Not identified as having disability,446,ell,1.0
+3E22E1F1A48C,4,Distance learning,F,12,No,Black/African American,Economically disadvantaged,Not identified as having disability,595,other,18.68285714285714
+F2010012FD04,5,Distance learning,M,11,No,White,Not economically disadvantaged,Not identified as having disability,569,other,18.68285714285714
+436637E5292F,5,Seeking multiple opinions,M,8,No,White,Not economically disadvantaged,Not identified as having disability,479,other,18.68285714285714
+89822D57FE56,2,Grades for extracurricular activities,M,8,No,White,Economically disadvantaged,Not identified as having disability,167,other,18.68285714285714
+9C52EAA3F005,4,Mandatory extracurricular activities,F,8,No,White,Not economically disadvantaged,Not identified as having disability,616,other,18.68285714285714
+24EB88B49A7E,4,Seeking multiple opinions,M,8,No,White,Not economically disadvantaged,Not identified as having disability,531,other,18.68285714285714
+8BDA09CC9FD2,4,Summer projects,F,11,No,Black/African American,Not economically disadvantaged,Not identified as having disability,451,other,18.68285714285714
+B185CAA596E4,4,Seeking multiple opinions,M,8,No,White,Not economically disadvantaged,Not identified as having disability,624,other,18.68285714285714
+93F5F89369D9,3,Seeking multiple opinions,M,8,Yes,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,494,ell,1.0
+65F8264950AD,2,Mandatory extracurricular activities,M,8,Yes,Hispanic/Latino,Economically disadvantaged,Identified as having disability,322,ell,1.0
+C0307836F819,4,Distance learning,M,11,No,White,Not economically disadvantaged,Not identified as having disability,583,other,18.68285714285714
+2C0AE28084B3,3,Distance learning,F,12,Yes,Hispanic/Latino,Not economically disadvantaged,Identified as having disability,270,ell,1.0
+E2BB0AA98EA5,2,Mandatory extracurricular activities,F,8,Yes,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,376,ell,1.0
+D37343CEA1EE,4,Grades for extracurricular activities,M,8,No,White,Economically disadvantaged,Not identified as having disability,308,other,18.68285714285714
+6DC53CAA1B35,2,Mandatory extracurricular activities,M,8,Yes,Hispanic/Latino,Not economically disadvantaged,Not identified as having disability,305,ell,1.0
+FBD21BB50633,3,Mandatory extracurricular activities,M,8,No,Black/African American,Economically disadvantaged,Not identified as having disability,225,other,18.68285714285714
+D8EAAA9AB53B,5,Distance learning,F,11,No,Black/African American,Economically disadvantaged,Not identified as having disability,637,other,18.68285714285714
+D5724EDF0DBA,5,Mandatory extracurricular activities,F,8,No,Asian/Pacific Islander,Not economically disadvantaged,Not identified as having disability,554,other,18.68285714285714
+98A2AD61198B,5,Distance learning,F,11,No,Asian/Pacific Islander,Not economically disadvantaged,Not identified as having disability,704,other,18.68285714285714
+FC39D2688C50,4,Community service,F,8,Yes,Asian/Pacific Islander,Not economically disadvantaged,Not identified as having disability,390,ell,1.0
+C6B21B6E5767,3,Distance learning,M,12,Yes,Black/African American,Not economically disadvantaged,Not identified as having disability,1008,ell,1.0
+A5E08B9B9392,5,Distance learning,F,11,Yes,Black/African American,Economically disadvantaged,Not identified as having disability,687,ell,1.0
+9451FC111896,4,Seeking multiple opinions,M,8,No,Asian/Pacific Islander,Not economically disadvantaged,Not identified as having disability,391,other,18.68285714285714
+5E9E3C993595,2,Community service,M,8,Yes,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,221,ell,1.0
+A7BC6B60D20F,4,Distance learning,M,12,Yes,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,700,ell,1.0
+8A6AAA29FBB2,4,Seeking multiple opinions,F,8,No,White,Not economically disadvantaged,Not identified as having disability,408,other,18.68285714285714
+5B225CED16B5,6,Distance learning,M,11,No,Black/African American,Not economically disadvantaged,Not identified as having disability,1003,other,18.68285714285714
+2FDB1B6086C9,3,Cell phones at school,F,8,No,Two or more races/Other,Not economically disadvantaged,Not identified as having disability,384,other,18.68285714285714
+2AAE43DCEAAE,3,Seeking multiple opinions,M,8,No,White,Not economically disadvantaged,Not identified as having disability,286,other,18.68285714285714
+B4BD4DD677AD,4,Seeking multiple opinions,F,8,No,Black/African American,Economically disadvantaged,Not identified as having disability,348,other,18.68285714285714
+B68ED8EDBA5D,6,Distance learning,M,11,No,Asian/Pacific Islander,Not economically disadvantaged,Not identified as having disability,791,other,18.68285714285714
+C6A9C44FAD1C,4,Mandatory extracurricular activities,F,8,Yes,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,431,ell,1.0
+7828F43230C2,4,Grades for extracurricular activities,M,8,No,White,Not economically disadvantaged,Not identified as having disability,320,other,18.68285714285714
+41BEF59908B1,3,Cell phones at school,F,8,No,Black/African American,Not economically disadvantaged,Not identified as having disability,265,other,18.68285714285714
+E84A634F67DC,3,Mandatory extracurricular activities,F,8,Yes,Asian/Pacific Islander,Economically disadvantaged,Not identified as having disability,345,ell,1.0
+0FBAD334BACA,4,Cell phones at school,F,8,No,White,Not economically disadvantaged,Not identified as having disability,361,other,18.68285714285714
+4BCA0580352F,4,Summer projects,F,11,No,Asian/Pacific Islander,Economically disadvantaged,Not identified as having disability,530,other,18.68285714285714
+696261D4BE63,2,Distance learning,M,11,No,Black/African American,Economically disadvantaged,Identified as having disability,165,other,18.68285714285714
+4548C04F9AC7,1,Distance learning,F,12,Yes,Asian/Pacific Islander,Not economically disadvantaged,Identified as having disability,952,ell,1.0
+94330AB7CD65,2,Community service,F,8,No,White,Economically disadvantaged,Identified as having disability,263,other,18.68285714285714
+B3A2B0817A9F,4,Distance learning,M,10,No,White,Not economically disadvantaged,Not identified as having disability,502,other,18.68285714285714
+F19F66A28B7E,4,Distance learning,M,11,Yes,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,582,ell,1.0
+FDD398F4D5E9,4,Distance learning,M,12,Yes,Asian/Pacific Islander,Economically disadvantaged,Not identified as having disability,905,ell,1.0
+3ACABC081389,4,Mandatory extracurricular activities,F,8,No,Asian/Pacific Islander,Not economically disadvantaged,Not identified as having disability,693,other,18.68285714285714
+3B55EC92FAAF,4,Grades for extracurricular activities,F,8,No,White,Not economically disadvantaged,Not identified as having disability,534,other,18.68285714285714
+5C5B17B1E3FA,4,Seeking multiple opinions,F,8,No,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,661,other,18.68285714285714
+3319B3A22F9B,4,Seeking multiple opinions,F,8,No,Hispanic/Latino,Not economically disadvantaged,Not identified as having disability,537,other,18.68285714285714
+14CD7481EF35,5,Seeking multiple opinions,M,8,No,Hispanic/Latino,Not economically disadvantaged,Not identified as having disability,1193,other,18.68285714285714
+E7DA3EBD8366,4,Mandatory extracurricular activities,M,8,No,Black/African American,Not economically disadvantaged,Not identified as having disability,483,other,18.68285714285714
+09F294EFAFC2,5,Distance learning,F,11,No,Asian/Pacific Islander,Economically disadvantaged,Not identified as having disability,673,other,18.68285714285714
+1C596BFDD837,5,Mandatory extracurricular activities,M,8,No,Hispanic/Latino,Not economically disadvantaged,Not identified as having disability,522,other,18.68285714285714
+C6C57367A0E9,5,Summer projects,M,11,No,Black/African American,Not economically disadvantaged,Not identified as having disability,514,other,18.68285714285714
+FD8DA401BE5D,3,Cell phones at school,M,8,No,Black/African American,Economically disadvantaged,Not identified as having disability,243,other,18.68285714285714
+0E9E596A69D0,5,Seeking multiple opinions,F,8,Yes,Asian/Pacific Islander,Not economically disadvantaged,Not identified as having disability,613,ell,1.0
+F2C57EEEF02C,5,Summer projects,F,11,No,White,Not economically disadvantaged,Not identified as having disability,776,other,18.68285714285714
+B6113C09A9DE,5,Summer projects,M,11,No,White,Not economically disadvantaged,Not identified as having disability,973,other,18.68285714285714
+94FE94B27DCD,2,Community service,F,8,No,Black/African American,Economically disadvantaged,Not identified as having disability,323,other,18.68285714285714
+2EDC00346850,5,Grades for extracurricular activities,M,8,No,White,Not economically disadvantaged,Not identified as having disability,625,other,18.68285714285714
+982F005448E3,3,Distance learning,F,12,Yes,Hispanic/Latino,Not economically disadvantaged,Not identified as having disability,637,ell,1.0
+05A474FBA68F,3,Grades for extracurricular activities,F,8,No,Black/African American,Economically disadvantaged,Not identified as having disability,220,other,18.68285714285714
+9B1A7C9A90C5,2,Seeking multiple opinions,M,8,Yes,Hispanic/Latino,Not economically disadvantaged,Identified as having disability,347,ell,1.0
+9CB26CEEE2D7,5,Community service,M,8,No,Hispanic/Latino,Not economically disadvantaged,Not identified as having disability,637,other,18.68285714285714
+0982DD0EB8E5,3,Distance learning,M,11,Yes,Black/African American,Not economically disadvantaged,Not identified as having disability,315,ell,1.0
+3A66E0D2874D,4,Distance learning,M,12,Yes,White,Not economically disadvantaged,Identified as having disability,405,ell,1.0
+38EE63B226BA,2,Cell phones at school,M,8,No,White,Not economically disadvantaged,Not identified as having disability,181,other,18.68285714285714
+81F8C7B45A58,5,Seeking multiple opinions,M,8,No,White,Not economically disadvantaged,Identified as having disability,462,other,18.68285714285714
+CA4E39042770,3,Distance learning,F,12,Yes,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,346,ell,1.0
+2CFBD4AA7BE5,4,Mandatory extracurricular activities,M,8,No,Two or more races/Other,Not economically disadvantaged,Not identified as having disability,459,other,18.68285714285714
+1A425C27196E,2,Cell phones at school,M,8,Yes,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,255,ell,1.0
+CDAE662C4C8F,4,Distance learning,F,12,Yes,Hispanic/Latino,Economically disadvantaged,Identified as having disability,1167,ell,1.0
+2B6B50852E0B,3,Distance learning,F,12,Yes,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,322,ell,1.0
+9BA405DDDF7A,4,Summer projects,F,11,No,White,Not economically disadvantaged,Not identified as having disability,285,other,18.68285714285714
+D8F3781C0ADC,4,Distance learning,F,12,Yes,Asian/Pacific Islander,Not economically disadvantaged,Not identified as having disability,451,ell,1.0
+20F2A0811902,3,Grades for extracurricular activities,M,8,Yes,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,331,ell,1.0
+3D7067F5F0E8,4,Summer projects,M,11,No,White,Not economically disadvantaged,Identified as having disability,358,other,18.68285714285714
+60D5DEB40F45,4,Distance learning,M,11,No,White,Not economically disadvantaged,Not identified as having disability,626,other,18.68285714285714
+168FBD2247BA,4,Distance learning,M,10,No,Black/African American,Economically disadvantaged,Not identified as having disability,603,other,18.68285714285714
+ADA8F6319D6C,4,Seeking multiple opinions,M,8,No,White,Not economically disadvantaged,Not identified as having disability,487,other,18.68285714285714
+D3BD101E28A4,4,Summer projects,F,11,Yes,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,446,ell,1.0
+3DC336733E9F,3,Distance learning,F,11,Yes,White,Not economically disadvantaged,Not identified as having disability,525,ell,1.0
+86542460611A,5,Seeking multiple opinions,F,8,No,Black/African American,Economically disadvantaged,Not identified as having disability,868,other,18.68285714285714
+93B23DB0F67B,2,Distance learning,M,12,Yes,Asian/Pacific Islander,Economically disadvantaged,Not identified as having disability,314,ell,1.0
+DD95B403F95F,2,Community service,F,8,No,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,219,other,18.68285714285714
+6761F7EC5A94,3,Mandatory extracurricular activities,F,8,No,Black/African American,Economically disadvantaged,Not identified as having disability,258,other,18.68285714285714
+07C6107B301F,5,Grades for extracurricular activities,M,8,No,Asian/Pacific Islander,Not economically disadvantaged,Not identified as having disability,387,other,18.68285714285714
+3CC68E5F3802,3,Seeking multiple opinions,F,8,No,Black/African American,Economically disadvantaged,Not identified as having disability,587,other,18.68285714285714
+B7B158E7E87B,4,Mandatory extracurricular activities,M,8,No,White,Not economically disadvantaged,Not identified as having disability,583,other,18.68285714285714
+3DAE999D059A,3,Distance learning,F,12,Yes,Asian/Pacific Islander,Not economically disadvantaged,Not identified as having disability,347,ell,1.0
+2F9941439707,4,Community service,F,8,No,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,525,other,18.68285714285714
+B2F7B08EA688,4,Seeking multiple opinions,F,8,Yes,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,524,ell,1.0
+C2B40B0DCC34,5,Distance learning,M,11,No,White,Not economically disadvantaged,Not identified as having disability,617,other,18.68285714285714
+50DFF5C46D9C,5,Seeking multiple opinions,F,8,No,White,Not economically disadvantaged,Not identified as having disability,773,other,18.68285714285714
+C1F37848EC02,4,Grades for extracurricular activities,F,8,No,White,Economically disadvantaged,Not identified as having disability,703,other,18.68285714285714
+AA7F2985C1AA,5,Mandatory extracurricular activities,M,8,No,White,Not economically disadvantaged,Not identified as having disability,637,other,18.68285714285714
+E968C7C1A689,2,Community service,M,8,No,White,Not economically disadvantaged,Not identified as having disability,153,other,18.68285714285714
+7BAA5548AC85,5,Grades for extracurricular activities,M,8,No,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,716,other,18.68285714285714
+2AD8A9FEE4C0,5,Distance learning,F,11,No,White,Not economically disadvantaged,Not identified as having disability,617,other,18.68285714285714
+453195490AEC,3,Cell phones at school,F,8,No,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,377,other,18.68285714285714
+38E5CA5C3B95,3,Grades for extracurricular activities,M,8,No,Hispanic/Latino,Not economically disadvantaged,Not identified as having disability,363,other,18.68285714285714
+B74EC94193F8,2,Cell phones at school,F,8,No,White,Economically disadvantaged,Not identified as having disability,197,other,18.68285714285714
+32152B4D2B18,4,Distance learning,F,11,No,Hispanic/Latino,Not economically disadvantaged,Not identified as having disability,495,other,18.68285714285714
+E83EAE114F13,2,Cell phones at school,F,8,No,Asian/Pacific Islander,,Not identified as having disability,230,other,18.68285714285714
+49C4EA2A4D21,3,Cell phones at school,F,8,Yes,Black/African American,Economically disadvantaged,Not identified as having disability,319,ell,1.0
+0214F87B86C3,4,Distance learning,M,12,Yes,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,419,ell,1.0
+87B9974CE965,2,Grades for extracurricular activities,F,8,Yes,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,221,ell,1.0
+16AFB1342251,5,Seeking multiple opinions,F,8,No,American Indian/Alaskan Native,Economically disadvantaged,Not identified as having disability,802,other,18.68285714285714
+CC067F0DC876,3,Community service,F,8,No,Black/African American,Economically disadvantaged,Not identified as having disability,212,other,18.68285714285714
+931D5E447FA7,3,Distance learning,M,12,Yes,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,432,ell,1.0
+BE4E34FD45B6,5,Distance learning,M,11,No,Asian/Pacific Islander,Not economically disadvantaged,Not identified as having disability,607,other,18.68285714285714
+FA63A2D4191E,4,Grades for extracurricular activities,M,8,Yes,Hispanic/Latino,Economically disadvantaged,Not identified as having disability,404,ell,1.0
+B8206613E7D9,4,Distance learning,M,11,Yes,Hispanic/Latino,Economically disadvantaged,Identified as having disability,480,ell,1.0
+F02A721B1221,2,Seeking multiple opinions,F,8,No,Black/African American,Economically disadvantaged,Not identified as having disability,167,other,18.68285714285714
+9E61674DE1D4,1,Summer projects,M,11,Yes,Asian/Pacific Islander,Not economically disadvantaged,Identified as having disability,163,ell,1.0
+F424BF3E3525,4,Seeking multiple opinions,M,8,No,Black/African American,Economically disadvantaged,Not identified as having disability,518,other,18.68285714285714
+A385801FF637,3,Cell phones at school,F,8,No,Black/African American,Not economically disadvantaged,Not identified as having disability,303,other,18.68285714285714

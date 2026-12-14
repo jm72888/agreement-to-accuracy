@@ -1,0 +1,51 @@
+text_id_kaggle,split,prompt,Overall,band
+7BC73C8FBDBC,train,Distance learning,3.0,middle
+49F54A35F6F3,train,Distance learning,4.0,middle
+3C693CBFEFB5,train,Distance learning,3.0,middle
+8F16365E363D,train,Distance learning,2.5,middle
+6CB31DED1BF0,train,Career commitment,3.5,middle
+DB9BA6D8278F,train,Career commitment,3.0,middle
+B1A435B54D4A,train,Career commitment,3.0,middle
+6792C2E73B6A,train,Success and failure,2.0,low
+C465964DA6D5,train,Success and failure,3.0,middle
+8A80B525C75D,train,Success and failure,3.0,middle
+F4BE7BB77A43,train,Being busy,2.5,middle
+C92C73888D49,train,Being busy,2.5,middle
+8B4BB870857D,train,Being busy,2.5,middle
+037ED3EA2982,train,Positive attitudes,3.0,middle
+10D5A47D0859,train,Positive attitudes,2.0,low
+0BB7AF7A448C,train,Impact of technology,2.5,middle
+1D327ADD95AA,train,Impact of technology,4.5,high
+07D5647B11AE,train,First impressions,2.5,middle
+ACAE11A04F63,train,First impressions,3.0,middle
+0E5C8FE6867B,train,Trying something beyond what you have mastered,2.5,middle
+3F908BB271AA,train,Trying something beyond what you have mastered,2.5,middle
+98D8FF9E3C56,train,Three-year high school program,3.5,middle
+D8F9861CD318,train,Three-year high school program,4.0,middle
+C93925EDB882,train,Individuality,4.0,middle
+930CF711E6B6,train,Individuality,2.5,middle
+C454239AC43D,train,Four-day work week,4.0,middle
+6B3B3CB54EB9,train,Four-day work week,3.0,middle
+F123CF0BF9DB,train,Self-reliance,2.5,middle
+6FEF6D46714D,train,Self-reliance,3.5,middle
+F1BB39C5E549,train,Working with a group or alone,2.5,middle
+80CCEFCCD166,train,Working with a group or alone,4.0,middle
+A9ACA0A6ADE8,train,Lunch menus,3.0,middle
+DE06A0AF7DEC,train,Influences of character,2.5,middle
+E11139259D4E,train,Extended school day,3.5,middle
+7A68E1FB7863,train,Year-round school,4.0,middle
+D2FB14A7C43B,train,Influencing behavior,3.0,middle
+9BEE648877EF,train,Cell phones in classrooms,2.5,middle
+E847B658E4DA,train,Enjoyable educational activities,4.0,middle
+E2B6281D99BD,train,Praising student work,2.0,low
+E7328989C861,train,Imagination,2.5,middle
+DF111089EFA4,train,Internships and shadowing,3.5,middle
+A39343536B4B,train,Spending time outdoors,3.0,middle
+BF580042A644,train,Curfews for teenagers,3.0,middle
+9B15B90564A3,train,Afterschool homework club,2.5,middle
+E9BFBEA772EF,train,Controlling extracurricular involvement,4.5,high
+911DD337DD61,train,Creative arts requirement,4.0,middle
+9DBCBFD45366,train,Seeking multiple opinions,3.5,middle
+89114CEF532E,train,Letter to employer,3.0,middle
+845693DC199E,train,Community service,4.0,middle
+9EADCECA2FB8,train,Cell phones at school,3.0,middle

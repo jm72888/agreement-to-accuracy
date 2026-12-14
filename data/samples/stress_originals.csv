@@ -1,0 +1,201 @@
+text_id_kaggle,split,prompt,Overall,band,in_core
+73D2B941F40F,train,Distance learning,3.0,middle,False
+F29244150DCB,train,Distance learning,3.5,middle,False
+29905A8482BC,train,Distance learning,3.0,middle,True
+1F0A461A2589,train,Distance learning,3.0,middle,True
+C38334385924,train,Distance learning,3.0,middle,False
+FF9E0379CD98,train,Distance learning,3.0,middle,False
+FC9DA73D1EA0,train,Distance learning,3.5,middle,True
+8DD09D4FCD4F,train,Distance learning,4.0,middle,False
+62654020C48D,train,Distance learning,3.0,middle,False
+E12450BAE343,train,Distance learning,3.5,middle,False
+A1D0490FD324,train,Distance learning,3.5,middle,False
+56AC4BE71C2F,train,Distance learning,3.0,middle,False
+0F7DB6BD1AD5,train,Distance learning,3.0,middle,False
+FE69FBDD5681,train,Distance learning,3.5,middle,False
+7921F1381801,train,Distance learning,3.5,middle,True
+07F3241EB3C6,train,Career commitment,3.0,middle,True
+15125AF6CB82,train,Career commitment,3.0,middle,False
+982053C6DAD6,train,Career commitment,4.0,middle,False
+37193A72B5D2,train,Career commitment,3.0,middle,False
+00B21F9B726F,train,Career commitment,3.0,middle,True
+161E5C8A6719,train,Career commitment,3.5,middle,False
+C41E40F2D803,train,Career commitment,3.0,middle,True
+9E96EB0152A6,train,Career commitment,3.5,middle,False
+F22FE8D7FA16,train,Career commitment,3.5,middle,False
+FBC269A9D3AE,train,Career commitment,3.0,middle,False
+A3E9A1C9917B,train,Career commitment,4.0,middle,False
+C7E050E7D5F0,train,Being busy,3.0,middle,False
+F86CA3BFAB20,train,Being busy,3.5,middle,False
+3CDCFB2C7F25,train,Being busy,4.0,middle,False
+8CD4C142DCEF,train,Being busy,3.0,middle,False
+D2C9C1EE55F2,train,Being busy,3.0,middle,True
+0381BBE47393,train,Being busy,3.5,middle,False
+8D734AF72931,train,Being busy,3.0,middle,True
+6CD851AF4D16,train,Being busy,3.0,middle,False
+36035C063AB3,train,Being busy,3.5,middle,False
+06C9FC1267BB,train,Being busy,3.0,middle,False
+E9CE67114F63,train,Success and failure,3.5,middle,True
+DFB7AB4481AC,train,Success and failure,3.5,middle,False
+81B000BCC5B3,train,Success and failure,3.0,middle,False
+8A165723DF82,train,Success and failure,3.0,middle,False
+5B14D81A0167,train,Success and failure,3.0,middle,True
+0420DDE0BABD,train,Success and failure,3.0,middle,False
+827D807512AB,train,Success and failure,3.0,middle,True
+E7A370A15B49,train,Success and failure,3.0,middle,False
+0484BCFC725D,train,Success and failure,3.0,middle,False
+EF36F9497E96,train,Success and failure,3.5,middle,False
+9F803521F9A6,train,Positive attitudes,3.0,middle,True
+43533F92E05B,train,Positive attitudes,3.0,middle,False
+D116B2A5E044,train,Positive attitudes,3.0,middle,False
+00BCADB373EF,train,Positive attitudes,3.5,middle,False
+C5DE10EA489B,train,Positive attitudes,3.5,middle,True
+A79B40F29DCA,train,Positive attitudes,4.0,middle,False
+D1A682106D3C,train,Positive attitudes,4.0,middle,False
+F97469E0877C,train,Positive attitudes,3.0,middle,False
+46AD88A6F157,train,Positive attitudes,3.5,middle,False
+4CFAF19AF547,train,Impact of technology,4.0,middle,True
+D1B9A2A7BEDA,train,Impact of technology,3.0,middle,False
+5CB186BF742C,train,Impact of technology,3.5,middle,False
+D0211302AE30,train,Impact of technology,3.5,middle,False
+F47F7676912A,train,Impact of technology,4.0,middle,True
+00D281524375,train,Impact of technology,3.0,middle,False
+4FCEF99DE6F0,train,Impact of technology,4.0,middle,False
+A0129E84B1D4,train,Impact of technology,3.5,middle,False
+9C601D9FCB5F,train,Impact of technology,3.5,middle,False
+A79D997C4B42,train,Working with a group or alone,3.5,middle,True
+9BAE37CAB3ED,train,Working with a group or alone,3.5,middle,False
+0943E322C195,train,Working with a group or alone,3.5,middle,False
+43EE2C3C7EB5,train,Working with a group or alone,4.0,middle,False
+3CDD56FF3477,train,Working with a group or alone,3.5,middle,True
+D8D84A2E4CE0,train,Working with a group or alone,3.0,middle,False
+D184EDBFB3B8,train,Working with a group or alone,3.0,middle,False
+9AC32EA4050B,train,Working with a group or alone,3.0,middle,False
+C1E9D98B3613,train,Trying something beyond what you have mastered,3.5,middle,True
+0A324290AFE7,train,Trying something beyond what you have mastered,3.5,middle,False
+6A4F483B0224,train,Trying something beyond what you have mastered,3.5,middle,False
+77A31D0A07A8,train,Trying something beyond what you have mastered,3.0,middle,False
+5FC3C342E64E,train,Trying something beyond what you have mastered,4.0,middle,True
+83F57096AF9C,train,Trying something beyond what you have mastered,3.0,middle,False
+F0BB52DD1DB6,train,Trying something beyond what you have mastered,4.0,middle,False
+53607F113053,train,Trying something beyond what you have mastered,3.5,middle,False
+9DF267887BEB,train,First impressions,3.0,middle,True
+A18B82F7407B,train,First impressions,4.0,middle,False
+53633B5F5F15,train,First impressions,4.0,middle,False
+5098F28A2EF3,train,First impressions,3.5,middle,False
+E6122E9ABFA3,train,First impressions,3.5,middle,True
+400E5AA27067,train,First impressions,4.0,middle,False
+92FFB3530304,train,First impressions,3.0,middle,False
+52F0677ACD21,train,First impressions,3.0,middle,False
+925DBAC486E5,train,Three-year high school program,3.5,middle,True
+77B932D27C9E,train,Three-year high school program,3.0,middle,False
+6D104CA14B33,train,Three-year high school program,4.0,middle,False
+655BD307F87D,train,Three-year high school program,4.0,middle,False
+924748264D34,train,Three-year high school program,3.5,middle,True
+54AC60510DC3,train,Three-year high school program,4.0,middle,False
+B067F0CBE15C,train,Three-year high school program,3.5,middle,False
+692357D5F3F0,train,Three-year high school program,3.5,middle,False
+58A9AE90D009,train,Four-day work week,4.0,middle,True
+E2456BDC6648,train,Four-day work week,3.5,middle,False
+615FAEE4F8EF,train,Four-day work week,4.0,middle,False
+8311ABD30CC1,train,Four-day work week,3.0,middle,True
+95FD6DF25420,train,Four-day work week,3.0,middle,False
+5CA2DCC616C6,train,Four-day work week,4.0,middle,False
+50611B996992,train,Four-day work week,3.0,middle,False
+6422237D967F,train,Self-reliance,3.5,middle,True
+DDD3771E1DF6,train,Self-reliance,3.5,middle,False
+685ABA004ADB,train,Self-reliance,3.5,middle,False
+82294A32E3E3,train,Self-reliance,3.5,middle,True
+A1BFCDA12FB1,train,Self-reliance,3.5,middle,False
+66F8D7FB98BE,train,Self-reliance,3.5,middle,False
+5C05D79FE75A,train,Self-reliance,3.0,middle,False
+8DCC1AC9A8EA,train,Individuality,3.0,middle,True
+E1CAFEEB258E,train,Individuality,3.0,middle,False
+DC099826F469,train,Individuality,3.0,middle,False
+5630E056A0DB,train,Individuality,3.5,middle,False
+70D93EF3CE5F,train,Individuality,3.0,middle,False
+6B479AF72202,train,Individuality,3.0,middle,False
+6D9728CB8711,train,Extended school day,3.0,middle,True
+5923F6631724,train,Extended school day,3.5,middle,False
+EC3B982A622A,train,Extended school day,3.0,middle,False
+D68907DB12ED,train,Extended school day,4.0,middle,False
+7101C080C12C,train,Extended school day,3.0,middle,False
+59CE34172C44,train,Lunch menus,3.0,middle,True
+483EE18C996B,train,Lunch menus,3.0,middle,False
+E4C49D70C330,train,Lunch menus,3.5,middle,False
+F75D6E5CCE78,train,Lunch menus,3.0,middle,False
+61C4FCA012D7,train,Lunch menus,3.5,middle,False
+BC0B186645A9,train,Influences of character,3.5,middle,True
+DCDED7261D03,train,Influences of character,4.0,middle,False
+7B802407D629,train,Influences of character,3.0,middle,False
+D1A0AFC80A9A,train,Influences of character,3.5,middle,False
+61992F84D5D1,train,Influences of character,3.0,middle,False
+EA1B7D05FE81,train,Spending time outdoors,3.5,middle,True
+C85795794D51,train,Spending time outdoors,4.0,middle,False
+1271A68BDC00,train,Spending time outdoors,3.5,middle,False
+FDE0B653AD74,train,Enjoyable educational activities,4.0,middle,True
+F2A97549C778,train,Enjoyable educational activities,3.5,middle,False
+13AB4CC7F80F,train,Enjoyable educational activities,3.0,middle,False
+7C6ED140EF65,train,Curfews for teenagers,3.0,middle,True
+F6194DEBEFA7,train,Curfews for teenagers,3.0,middle,False
+050BFA60C6AF,train,Curfews for teenagers,3.0,middle,False
+46EF1F716C52,train,Year-round school,3.5,middle,True
+E969EF7D2D8A,train,Year-round school,3.0,middle,False
+1214E4605B0C,train,Year-round school,3.5,middle,False
+DC5DAF538DF2,train,Influencing behavior,3.5,middle,True
+DF8B648769C5,train,Influencing behavior,3.5,middle,False
+0ABD502C5BF9,train,Influencing behavior,3.0,middle,False
+F55F4FD90B3C,train,Cell phones in classrooms,3.0,middle,True
+B76C582FA08B,train,Cell phones in classrooms,3.0,middle,False
+A8DFA8766B31,train,Cell phones in classrooms,3.0,middle,False
+F60545D8271E,train,Afterschool homework club,3.5,middle,True
+BF0AF86DFDE1,train,Afterschool homework club,3.5,middle,False
+9255DC307B75,train,Afterschool homework club,3.0,middle,False
+FE14D7378CFB,train,Imagination,3.0,middle,True
+BD9FE34E4670,train,Imagination,3.0,middle,False
+90EBF38FCFBA,train,Imagination,3.5,middle,False
+E1B30D0F1F11,train,Creative arts requirement,3.0,middle,True
+9E1DFDF33C0B,train,Creative arts requirement,3.5,middle,False
+90526CA48E47,train,Creative arts requirement,3.5,middle,False
+DE841BF24A2F,train,Seeking multiple opinions,3.0,middle,True
+9E753C182039,train,Seeking multiple opinions,3.0,middle,False
+861B660C2E86,train,Seeking multiple opinions,3.0,middle,False
+F58DF8739B42,train,Controlling extracurricular involvement,3.0,middle,True
+E3096B04916A,train,Controlling extracurricular involvement,4.0,middle,False
+D579D6F26A91,train,Controlling extracurricular involvement,3.0,middle,False
+F9072F36ECE7,train,Internships and shadowing,3.0,middle,True
+C78951522AC0,train,Internships and shadowing,3.5,middle,False
+99E81F82C597,train,Internships and shadowing,3.0,middle,False
+51E3EAF96CD0,train,Praising student work,3.0,middle,True
+876DD6D022A9,train,Praising student work,3.0,middle,False
+E96C0F9CE5E3,train,Praising student work,3.0,middle,False
+EBA7A8A0384C,train,Places to visit,3.0,middle,True
+2C0F002E8882,train,Places to visit,3.0,middle,False
+9C57307D58A5,train,Places to visit,3.5,middle,False
+EC64EE12DBB4,train,Letter to employer,3.5,middle,True
+386C2A01AD9D,train,Letter to employer,3.0,middle,False
+9054912D1EA7,train,Letter to employer,3.0,middle,False
+F0078F48B6D1,train,Talents and skills,3.5,middle,True
+265FCDBBF0C1,train,Talents and skills,3.0,middle,False
+9E8984D81AC3,train,Talents and skills,3.0,middle,False
+32E2949B0C66,train,Mandatory extracurricular activities,3.0,middle,True
+DC6EDCFCFBC2,train,Mandatory extracurricular activities,3.0,middle,False
+172F67E7FBBC,train,Community service,3.0,middle,True
+44DCCF637033,train,Community service,3.5,middle,False
+4288F88C8D15,train,Grades for extracurricular activities,3.0,middle,False
+8593D649EBE4,train,Grades for extracurricular activities,3.0,middle,False
+280F4A13DE2B,train,Cell phones at school,4.0,middle,False
+790891A35047,train,Cell phones at school,3.0,middle,False
+78303F7A5AB0,train,Learning from the experience of others,3.5,middle,False
+F1CB29904BBD,train,Learning from the experience of others,3.0,middle,False
+F40D707EC722,train,Future accomplishments,3.5,middle,False
+B1E8A95B0939,train,Future accomplishments,3.0,middle,False
+EB403A2AA1DB,train,Lessons with elementary school students,3.5,middle,False
+7E48A7A7B400,train,Lessons with elementary school students,4.0,middle,False
+C71E90669DFA,train,Benefits of a problem,3.0,middle,False
+26E2AD762E9B,train,Benefits of a problem,3.0,middle,False
+D9AAC11BC7AC,train,Benefits of a good attitude,3.0,middle,False
+46D16CB314CD,train,Benefits of a good attitude,3.0,middle,False
+D5588B5DD6FF,train,Setting our aim,3.5,middle,False
+F17F4DF6095D,train,Honesty,3.0,middle,False
+095E153640F7,train,Summer projects,3.5,middle,False

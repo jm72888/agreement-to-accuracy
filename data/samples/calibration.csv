@@ -1,0 +1,101 @@
+text_id_kaggle,split,prompt,Overall,band
+DA228B928B61,train,Distance learning,3.5,middle
+AB75D2DC92B7,train,Distance learning,2.0,low
+87AF2FEABA83,train,Distance learning,4.0,middle
+2BA422F3619F,train,Distance learning,3.0,middle
+EFDC396D9F7A,train,Distance learning,3.0,middle
+5C69070E1E48,train,Distance learning,3.5,middle
+2E8A8C550F8D,train,Distance learning,2.0,low
+CE98C42F51C2,train,Career commitment,2.5,middle
+C3F3118898B5,train,Career commitment,4.5,high
+41641B53F554,train,Career commitment,3.0,middle
+51C93A7260DE,train,Career commitment,2.5,middle
+1E176F592611,train,Career commitment,2.5,middle
+7F21F77E9AA3,train,Career commitment,3.0,middle
+327EB11122D0,train,Success and failure,2.0,low
+EA40087521CC,train,Success and failure,2.5,middle
+FD0881855804,train,Success and failure,2.5,middle
+44D395C2AD83,train,Success and failure,3.5,middle
+F610B3CBF3DF,train,Success and failure,4.0,middle
+4FD5B8B612C6,train,Success and failure,3.0,middle
+550D53DE2832,train,Being busy,2.5,middle
+B1BF25C4C28B,train,Being busy,4.0,middle
+E33FFA17ED69,train,Being busy,3.5,middle
+ACE1BE41A8E0,train,Being busy,3.5,middle
+A764E2DFDDD7,train,Being busy,2.5,middle
+9F7610DBE2DC,train,Positive attitudes,3.0,middle
+5EFD8FA4133A,train,Positive attitudes,3.0,middle
+605BF3B67175,train,Positive attitudes,3.5,middle
+C3FBD51A2343,train,Positive attitudes,3.0,middle
+8EF3D97E2310,train,Positive attitudes,3.5,middle
+A5F6E232286C,train,Impact of technology,3.5,middle
+6D728858E86F,train,Impact of technology,3.5,middle
+70996505E3B0,train,Impact of technology,2.0,low
+C255CCC30A3E,train,Impact of technology,2.0,low
+959946A3FB03,train,Impact of technology,3.0,middle
+49D2A80F1484,train,First impressions,2.5,middle
+1C31DA60C28D,train,First impressions,2.0,low
+9715AAF5B952,train,First impressions,3.5,middle
+453F18C3C8BD,train,First impressions,2.0,low
+9D9B85A82575,train,First impressions,2.0,low
+8C0D50387A60,train,Trying something beyond what you have mastered,3.0,middle
+C1314085435C,train,Trying something beyond what you have mastered,2.5,middle
+F1B4090C8B06,train,Trying something beyond what you have mastered,3.5,middle
+E55289EA6492,train,Trying something beyond what you have mastered,2.5,middle
+953BEF800163,train,Three-year high school program,3.5,middle
+6D2AFE5412CB,train,Three-year high school program,3.0,middle
+2C681168A674,train,Three-year high school program,3.0,middle
+BF72FB4B953F,train,Three-year high school program,4.5,high
+F6C88F801A8A,train,Individuality,2.5,middle
+EFCC45260444,train,Individuality,2.5,middle
+6EF7CBB46501,train,Individuality,3.0,middle
+1C911B0C2A2D,train,Individuality,2.0,low
+7C14A6539215,train,Four-day work week,3.0,middle
+278DE0BFACBF,train,Four-day work week,3.0,middle
+3898358B58BB,train,Four-day work week,3.5,middle
+C2E3AD707EDC,train,Four-day work week,3.0,middle
+394F5867B7EC,train,Working with a group or alone,3.0,middle
+97C6E22BA8EE,train,Working with a group or alone,3.0,middle
+39B3FC0EAE2A,train,Working with a group or alone,3.5,middle
+3012637E06B5,train,Self-reliance,3.0,middle
+79F917A8CFEC,train,Self-reliance,3.0,middle
+392BCD798D37,train,Self-reliance,2.5,middle
+8C645419E1B4,train,Lunch menus,4.0,middle
+29E1FB4B1D42,train,Lunch menus,2.0,low
+36A74F4F050A,train,Influences of character,3.0,middle
+BA5DC45B0E3F,train,Influences of character,3.5,middle
+60FD2E2FB768,train,Extended school day,4.0,middle
+CD52F56B2392,train,Extended school day,3.0,middle
+94131A88E955,train,Year-round school,3.0,middle
+2F81111E7831,train,Year-round school,3.0,middle
+A570CD64F0F9,train,Influencing behavior,5.0,high
+36A5035117B4,train,Influencing behavior,3.0,middle
+6531927DF837,train,Cell phones in classrooms,4.5,high
+4B174612FD60,train,Cell phones in classrooms,4.0,middle
+F5B510BCCA2D,train,Enjoyable educational activities,3.5,middle
+5FEB3F213A84,train,Enjoyable educational activities,4.0,middle
+253108CDC69F,train,Internships and shadowing,3.5,middle
+4E0094B179E0,train,Praising student work,4.5,high
+25BFA95D04DE,train,Praising student work,3.0,middle
+2CAAF1F40F49,train,Imagination,3.0,middle
+5BE99F2E4030,train,Spending time outdoors,4.5,high
+56F9E8427D97,train,Curfews for teenagers,4.0,middle
+35E552843ADF,train,Afterschool homework club,3.5,middle
+E0BABC4506D0,train,Controlling extracurricular involvement,3.0,middle
+85D3E5A1D64E,train,Creative arts requirement,3.5,middle
+86BB790A5875,train,Seeking multiple opinions,3.5,middle
+681B9CD21B07,train,Cell phones at school,3.5,middle
+7FB1724D76FF,train,Letter to employer,3.0,middle
+66F7AD6B99E2,train,Mandatory extracurricular activities,3.0,middle
+72766FE38307,train,Community service,2.0,low
+F1270F8362F8,train,Talents and skills,4.5,high
+EACD6F08F69C,train,Places to visit,4.0,middle
+42F8715D04A3,train,Lessons with elementary school students,4.0,middle
+7835355C55D8,train,Grades for extracurricular activities,2.5,middle
+AF6E7702012F,train,Benefits of a problem,3.0,middle
+E0DF99CD1D9C,train,Future accomplishments,2.0,low
+B31D05A5A9CB,train,Learning from the experience of others,3.0,middle
+DEDD5C568B4C,train,Honesty,3.5,middle
+C24F3DD7A37E,train,Benefits of a good attitude,3.5,middle
+E433745B3F87,train,Setting our aim,3.0,middle
+90E5BB6CBE11,train,Summer projects,3.0,middle
